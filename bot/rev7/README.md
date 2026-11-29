@@ -1,23 +1,23 @@
 # 🐕 Segugio
 **BTC guida · versione B · Rev 7 · SIMULATO** (nessun ordine reale)
 
-## ➡️ 1.999,72 $   (-0,01 %)
+## ⬇️ 1.983,70 $   (-0,82 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 5 giorni · ultimo controllo 2026-11-29 16:22 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 5 giorni · ultimo controllo 2026-11-29 22:51 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC |
 |:-:|:-:|:-:|:-:|:-:|
-| **1** | **0** | **0 %** | **+0,00 R** | **2** |
+| **0** | **1** | **0 %** | **-1,09 R** | **2** |
 
-**BTC adesso:** ultima candela 4h chiusa alle 2026-11-29 16:00: **+1,51 % (serve oltre 1,25 %)**
-
-### Posizioni aperte
-
-| | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Variazione | Risultato | Stop | Fase | Da |
-|---|---|--:|--:|--:|--:|--:|:-:|--:|
-| 🔴 **DOGE** | 2026-11-29 16:22 | 0,0578 | 0,0578 | -0,0 % | -0,28 $ | 0,0567 | 1 | 0 h |
+**BTC adesso:** ultima candela 4h chiusa alle 2026-11-29 20:00: **+0,80 % (serve oltre 1,25 %)**
 
 **Ultimo scatto di BTC:** 2026-11-29 16:00 UTC, +1,0 ATR (+1,51 %) → DOGE (1,8 ATR)
+
+### Ultime operazioni chiuse
+
+| | Moneta | Entrata | Uscita | Risultato | R | Motivo |
+|---|---|---|---|--:|--:|---|
+| ❌ | DOGE | 2026-11-29 16:00 | 2026-11-29 21:45 | -16,30 $ | -1,09 | stop iniziale |
 
 ---
 
