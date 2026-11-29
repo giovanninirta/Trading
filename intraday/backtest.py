@@ -58,3 +58,33 @@ def stats(T,w=0.2,days=None):
     act=(dr!=0)
     return dict(n=len(T),pf=g/b if b>0 else 9,pos=(dr[act]>0).mean(),dd=dd,ret=eq.iloc[-1]-1,tpd=len(T)/max(act.sum(),1))
 def fmt(n,s):return f"{n:<28}n={s['n']:>5} tpd={s['tpd']:.1f} PF={s['pf']:.2f} pos={s['pos']:.0%} DD={s['dd']:.0%} ret={s['ret']:+.0%}"
+MAK=0.0002
+def run_maker(D,sig,sl=2,tp=4,hold=36,cap=10,lo=None,hi=None,fee=FEE,mak=MAK,slip=SLIP,wait=1):
+    """entry: limit at signal-bar close, valid `wait` bars, fills only if price trades THROUGH it. TP limit (maker), SL/time taker+slip."""
+    T=[]
+    for s,df in D.items():
+        sg=sig[s].reindex(df.index).fillna(0).values;h,l,c=df.h.values,df.l.values,df.c.values
+        day=np.asarray((df.index.normalize()-pd.Timestamp("1970-01-01")).days);atr=((df.h-df.l).rolling(48).mean()).values;ts=df.index
+        free=0;cnt={}
+        for i in np.nonzero(sg)[0]:
+            if i<free or i+wait+2>=len(df) or day[i+wait]!=day[i] or np.isnan(atr[i]):continue
+            t=ts[i]
+            if lo is not None and not(lo<=t<hi):continue
+            if cnt.get(day[i],0)>=cap:continue
+            d=sg[i];e=c[i];f=None
+            for k in range(i+1,i+1+wait):
+                if (d>0 and l[k]<e) or (d<0 and h[k]>e):f=k;break
+            if f is None:continue
+            a=atr[i];slp=e-d*sl*a;tpp=e+d*tp*a;x=None;cost=mak;last=f
+            for j in range(f,min(f+hold,len(df))):
+                if day[j]!=day[i]:break
+                last=j
+                if d>0:
+                    if l[j]<=slp:x=slp*(1-slip);cost+=fee;break
+                    if h[j]>tpp:x=tpp;cost+=mak;break
+                else:
+                    if h[j]>=slp:x=slp*(1+slip);cost+=fee;break
+                    if l[j]<tpp:x=tpp;cost+=mak;break
+            if x is None:x=c[last]*(1-d*slip);cost+=fee
+            T.append((ts[f],s,d,d*(x/e-1)-cost));free=last+1;cnt[day[i]]=cnt.get(day[i],0)+1
+    return pd.DataFrame(T,columns=["t","s","d","pnl"]).sort_values("t").reset_index(drop=True)

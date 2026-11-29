@@ -20,3 +20,7 @@
 ![equity](equity.png)
 
 Codice: fetch.py, backtest.py, explore.py, giro1.py.
+
+## Giro 3 — ingressi maker (limit)
+Limit al close del segnale, fill solo se il prezzo lo attraversa, TP maker (0,02%), SL/tempo taker+slippage; griglia 48 combinazioni (`giro3.py`).
+Risultato: migliore = lead-lag BTC→alt z2.5 (SL/TP 3/3, 3h): TRAIN PF 1,03 (n=351), VALID PF 1,14 ma n=38 (non significativo). Dip-buy: PF 0,92. Nessuna supera PF 1,3 / ≥300 op OOS → **❌ confermato, TEST mai usato**.
