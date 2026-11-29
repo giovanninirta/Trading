@@ -1,5 +1,5 @@
 import numpy as np,pandas as pd
-SYMS=["BTCUSDT","ETHUSDT","SOLUSDT","XRPUSDT","ADAUSDT"]
+SYMS=["BTCUSDT","ETHUSDT","SOLUSDT","XRPUSDT","ADAUSDT","DOGEUSDT","LTCUSDT","LINKUSDT","AVAXUSDT","DOTUSDT"]
 FEE=0.0005   # Kraken Futures perp taker 0.05% per side (maker 0.02%)
 SLIP=0.0002  # slippage per side
 def load():

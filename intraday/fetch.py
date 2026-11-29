@@ -1,5 +1,5 @@
 import io,zipfile,requests,pandas as pd
-S=["BTCUSDT","ETHUSDT","SOLUSDT","XRPUSDT","ADAUSDT"]
+S=["DOGEUSDT","LTCUSDT","LINKUSDT","AVAXUSDT","DOTUSDT"]
 for s in S:
     fr=[]
     for m in pd.period_range("2024-10","2026-10",freq="M"):
