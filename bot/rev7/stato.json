@@ -1,24 +1,43 @@
 {
  "capitale": 2000.0,
- "posizioni": [],
- "ultima_candela": 1795910400,
+ "posizioni": [
+  {
+   "moneta": "DOGE",
+   "ingresso": 1795968000,
+   "entrata_t": 1795969345,
+   "prezzo": 0.05783,
+   "atr": 0.0010865183650959943,
+   "stop": 0.056743481634904,
+   "stop0": 0.056743481634904,
+   "massimo": 0.05783,
+   "fase2": false,
+   "quantita": 13805.565080047874,
+   "rischio_usd": 15.0,
+   "ultimo_15m": 0,
+   "ultima_chiusura": 0.05783,
+   "z": 1.7757304458260055
+  }
+ ],
+ "ultima_candela": 1795953600,
  "chiuse": 0,
  "vinte": 0,
  "somma_r": 0.0,
- "segnali": 1,
+ "segnali": 2,
  "ultimo_segnale": {
-  "t": 1795636800,
-  "z": 1.2232846506787833,
-  "pct": 0.026636460371400217,
-  "monete": [],
-  "nota": "saltato: controllo arrivato 229 minuti dopo la chiusura"
+  "t": 1795968000,
+  "z": 1.0053601412048865,
+  "pct": 0.015075036417222742,
+  "monete": [
+   "DOGE (1,8 ATR)"
+  ],
+  "nota": ""
  },
  "btc_ultima": {
-  "t": 1795910400,
-  "z": -0.09167514378934291,
-  "pct": -0.0014665228238149863,
-  "atr": 902.7172083563779,
-  "prezzo": 59237.0
+  "t": 1795953600,
+  "z": 1.0053601412048865,
+  "pct": 0.015075036417222742,
+  "atr": 929.1652723523241,
+  "prezzo": 59928.0
  },
  "avvio": 1795559750
 }
