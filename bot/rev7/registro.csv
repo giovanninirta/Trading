@@ -3,3 +3,4 @@ data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-11-29 16:22,DOGE,COMPRA,0.05783,0.0567435,,,2000.00,"BTC +1.0 ATR, moneta +1.8 ATR, posizione 798 $"
 2026-11-29 21:45,DOGE,VENDE,0.0567334,0.0567435,-1.09,-16.30,1983.70,stop iniziale
 2026-12-01 06:12,BTC,SEGNALE SALTATO,,,,,1983.70,saltato: controllo arrivato 132 minuti dopo la chiusura
+2026-12-04 03:05,BTC,SEGNALE SALTATO,,,,,1983.70,saltato: controllo arrivato 186 minuti dopo la chiusura
