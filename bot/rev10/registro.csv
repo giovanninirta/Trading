@@ -3,3 +3,4 @@ data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-12-02 03:02,BTC,SEGNALE SHORT SALTATO,,,,,2000.00,saltato: controllo arrivato 182 minuti dopo la chiusura
 2026-12-04 03:05,BTC,SEGNALE SHORT SALTATO,,,,,2000.00,saltato: controllo arrivato 186 minuti dopo la chiusura
 2026-12-04 13:48,BTC,SEGNALE SHORT SALTATO,,,,,2000.00,saltato: controllo arrivato 348 minuti dopo la chiusura
+2026-12-05 03:33,BTC,SEGNALE SHORT SALTATO,,,,,2000.00,saltato: controllo arrivato 213 minuti dopo la chiusura
