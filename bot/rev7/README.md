@@ -3,15 +3,15 @@
 
 ## ⬇️ 1.983,70 $   (-0,82 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 11 giorni · ultimo controllo 2026-12-06 10:34 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 12 giorni · ultimo controllo 2026-12-06 18:55 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC |
 |:-:|:-:|:-:|:-:|:-:|
-| **0** | **1** | **0 %** | **-1,09 R** | **5** |
+| **0** | **1** | **0 %** | **-1,09 R** | **6** |
 
-**BTC adesso:** ultima candela 4h chiusa alle 2026-12-06 08:00: **-0,29 % (serve oltre 1,25 %)**
+**BTC adesso:** ultima candela 4h chiusa alle 2026-12-06 16:00: **+3,18 % (serve oltre 1,25 %)**
 
-**Ultimo scatto di BTC:** 2026-12-05 20:00 UTC, +0,4 ATR (+2,23 %) → nessuna moneta abbastanza forte · saltato: controllo arrivato 57 minuti dopo la chiusura
+**Ultimo scatto di BTC:** 2026-12-06 16:00 UTC, +0,6 ATR (+3,18 %) → nessuna moneta abbastanza forte · saltato: controllo arrivato 176 minuti dopo la chiusura
 
 ### Ultime operazioni chiuse
 
