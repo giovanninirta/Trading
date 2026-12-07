@@ -7,23 +7,23 @@ Tutti i bot sono **simulati**: seguono i prezzi veri di Kraken e registrano cosa
 <!-- RIEPILOGO -->
 ## 📡 Situazione adesso
 
-BTC **46.038 $** · aggiornato alle **01:07 UTC** del 07/12/2026 (ogni 15 minuti) · ATR 4 h di BTC 2.132 $
+BTC **48.053 $** · aggiornato alle **09:56 UTC** del 07/12/2026 (ogni 15 minuti) · ATR 4 h di BTC 2.043 $
 
 ### Quanto manca al prossimo segnale
 Il segnale conta solo **alla chiusura della candela**: guarda il movimento della candela in corso rispetto alla chiusura precedente.
 
 | Segnale (bot) | Candela in corso | Movimento adesso | Serve alla chiusura | Manca | Chiude |
 |---|---|--:|---|--:|---|
-| **Long, BTC oltre 2 ATR** (Cecchino, Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 00:00 | **−0,2 ATR** (−0,75 %) | oltre +2,0 ATR → BTC sopra **50.650 $** | **+2,2 ATR** = +4.612 $ (+10,02 %) | 04:00 UTC (tra 2 h 52 min) |
-| **Long, BTC oltre +1,25 %** (Segugio) | 4 h dalle 00:00 | **−0,75 %** | oltre +1,25 % → BTC sopra **46.966 $** | **+2,02 %** = +928 $ | 04:00 UTC (tra 2 h 52 min) |
-| **Short, BTC sotto −1,5 %** (Segugio Short, Cecchino + Short) | 8 h dalle 00:00 | **−0,75 %** | sotto −1,5 % → BTC sotto **45.690 $** e BTC sotto 73.640 $ (media 160 × 1,05): ✅ sì | **−0,76 %** = −348 $ | 08:00 UTC (tra 6 h 52 min) |
+| **Long, BTC oltre 2 ATR** (Cecchino, Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 08:00 | **+0,1 ATR** (+0,44 %) | oltre +2,0 ATR → BTC sopra **51.930 $** | **+1,9 ATR** = +3.877 $ (+8,07 %) | 12:00 UTC (tra 2 h 03 min) |
+| **Long, BTC oltre +1,25 %** (Segugio) | 4 h dalle 08:00 | **+0,44 %** | oltre +1,25 % → BTC sopra **48.442 $** | **+0,81 %** = +389 $ | 12:00 UTC (tra 2 h 03 min) |
+| **Short, BTC sotto −1,5 %** (Segugio Short, Cecchino + Short) | 8 h dalle 08:00 | **+0,44 %** | sotto −1,5 % → BTC sotto **47.126 $** e BTC sotto 73.418 $ (media 160 × 1,05): ✅ sì | **−1,93 %** = −927 $ | 16:00 UTC (tra 6 h 03 min) |
 
 ### Bot
 
 | Bot | Capitale (equity) | Risultato | Operazioni chiuse | Vinte | Risultato medio | Aperte | Ordini in attesa | Scatti BTC visti |
 |---|--:|--:|:-:|:-:|:-:|:-:|:-:|:-:|
 | [🎯 Cecchino](bot/rev6/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | – | 0 |
-| [🐕 Segugio](bot/rev7/README.md) | 🔴 **1.983,70 $** | −0,82 % | **1** | 0 % | -1,09 R | 0 | – | 6 |
+| [🐕 Segugio](bot/rev7/README.md) | 🔴 **1.983,70 $** | −0,82 % | **1** | 0 % | -1,09 R | 0 | – | 7 |
 | [🎯 Cecchino 29](bot/rev8/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | – | 0 |
 | [🎯 Cecchino 29 Stop](bot/rev11/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | 0 | 0 |
 | [🐕 Segugio Short](bot/rev9/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | – | 6 |
