@@ -1,0 +1,20 @@
+{
+ "capitale": 2000.0,
+ "posizioni": [],
+ "ordini": [],
+ "scaduti": 0,
+ "ultima_candela": 1796875200,
+ "chiuse": 0,
+ "vinte": 0,
+ "somma_r": 0.0,
+ "segnali": 0,
+ "ultimo_segnale": null,
+ "btc_ultima": {
+  "t": 1796875200,
+  "z": -0.2561868798015912,
+  "pct": -0.008553654743390315,
+  "atr": 1562.362744941858,
+  "prezzo": 48450.0
+ },
+ "avvio": 1795726854
+}

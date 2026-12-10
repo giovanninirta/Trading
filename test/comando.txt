@@ -1,2 +1,2 @@
 # Una riga per test: nome dello script nella cartella test + eventuali parametri.
-cecchino_periodo_atr_rev1.py
+replay_bot_dal_vivo_rev1.py

@@ -4,6 +4,34 @@
 
 Tutti i bot sono **simulati**: seguono i prezzi veri di Kraken e registrano cosa avrebbero fatto, senza ordini reali e senza chiavi API. Ognuno parte con 2.000 simulati.
 
+<!-- RIEPILOGO -->
+## 📡 Situazione adesso
+
+BTC **48.192 $** · aggiornato alle **08:33 UTC** del 10/12/2026 (ogni 15 minuti) · ATR 4 h di BTC 1.561 $
+
+### Quanto manca al prossimo segnale
+Il segnale conta solo **alla chiusura della candela**: guarda il movimento della candela in corso rispetto alla chiusura precedente.
+
+| Segnale (bot) | Candela in corso | Movimento adesso | Serve alla chiusura | Manca | Chiude |
+|---|---|--:|---|--:|---|
+| **Long, BTC oltre 2 ATR** (Cecchino, Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 08:00 | **−0,2 ATR** (−0,53 %) | oltre +2,0 ATR → BTC sopra **51.571 $** | **+2,2 ATR** = +3.379 $ (+7,01 %) | 12:00 UTC (tra 3 h 26 min) |
+| **Long, BTC oltre +1,25 %** (Segugio) | 4 h dalle 08:00 | **−0,53 %** | oltre +1,25 % → BTC sopra **49.056 $** | **+1,79 %** = +864 $ | 12:00 UTC (tra 3 h 26 min) |
+| **Short, BTC sotto −1,5 %** (Segugio Short, Cecchino + Short) | 8 h dalle 08:00 | **−0,53 %** | sotto −1,5 % → BTC sotto **47.723 $** e BTC sotto 71.441 $ (media 160 × 1,05): ✅ sì | **−0,97 %** = −469 $ | 16:00 UTC (tra 7 h 26 min) |
+
+### Bot
+
+| Bot | Capitale (equity) | Risultato | Operazioni chiuse | Vinte | Risultato medio | Aperte | Ordini in attesa | Scatti BTC visti |
+|---|--:|--:|:-:|:-:|:-:|:-:|:-:|:-:|
+| [🎯 Cecchino](bot/rev6/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | – | 0 |
+| [🐕 Segugio](bot/rev7/README.md) | 🔴 **1.983,70 $** | −0,82 % | **1** | 0 % | -1,09 R | 0 | – | 9 |
+| [🎯 Cecchino 29](bot/rev8/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | – | 0 |
+| [🎯 Cecchino 29 Stop](bot/rev11/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | 0 | 0 |
+| [🐕 Segugio Short](bot/rev9/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | – | 8 |
+| [🎯 Cecchino + Short](bot/rev10/README.md) | ⚪ **2.000,00 $** | +0,00 % | **0** | – | – | 0 | – | 8 |
+
+Capitale di partenza 2.000 $ simulati per bot; l'equity comprende le posizioni aperte ai prezzi di adesso.
+<!-- /RIEPILOGO -->
+
 ## 🚀 Bot "BTC guida": dopo uno scatto forte di BTC
 Perpetui Kraken, controllo ogni 15 minuti ([esecuzioni](https://github.com/giovanninirta/Trading/actions/workflows/bot_btc_guida.yml)).
 
@@ -14,6 +42,7 @@ Perpetui Kraken, controllo ogni 15 minuti ([esecuzioni](https://github.com/giova
 | **[🎯 Cecchino 29](bot/rev8/README.md)** | **Long**, stessa regola di Cecchino ma sceglie tra più monete | 29 | 25/11/2026 | ≈ +31 %/anno, calo −14 % |
 | **[🐕 Segugio Short](bot/rev9/README.md)** | **Short** quando BTC scende di oltre l'1,5 % in 8 ore ed è sotto la sua media: vende le monete che crollano con lui (non le più crollate) | 29 | 26/11/2026 | ≈ +9 %/anno, calo −10 % |
 | **[🎯 Cecchino + Short](bot/rev10/README.md)** | **Long e short insieme** sullo stesso conto: Cecchino 29 + Segugio Short | 29 | 26/11/2026 | ≈ +40 %/anno, calo −19 % |
+| **[🎯 Cecchino 29 Stop](bot/rev11/README.md)** | **Long**, come Cecchino 29 ma non compra subito: ordine stop 0,1 ATR sopra la chiusura, valido 4 ore (compra solo se la moneta continua a salire) | 29 | 27/11/2026 | 2023-2026: ≈ +30 %/anno, calo −12 % (Cecchino 29 nello stesso periodo +30 %, −14 %) |
 
 Rischio 0,75 % del capitale per operazione, leva massima 3. I numeri dei test sono ottimisti (regole scelte guardando il passato): dal vivo è normale fare meno. Il confronto dal vivo dirà quale regge.
 
@@ -36,6 +65,7 @@ Girano in parallelo per vedere sui prezzi reali se il filtro "più forte di BTC"
 |---|---|
 | [`bot/rev6`](bot/rev6) · [`rev7`](bot/rev7) · [`rev8`](bot/rev8) | Cecchino, Segugio, Cecchino 29 (BTC guida, solo long) |
 | [`bot/rev9`](bot/rev9) · [`rev10`](bot/rev10) | Segugio Short, Cecchino + Short (motore long/short) |
+| [`bot/rev11`](bot/rev11) | Cecchino 29 Stop (ingresso con ordine stop) |
 | [`bot/rev2`](bot/rev2) · [`rev3`](bot/rev3) | Trend semplice, Trend più forte di BTC |
 | [`bot/archivio_rev1`](bot/archivio_rev1) | Prima versione (10 monete in USDT), non più attiva |
 | [`test/`](test) | Script di verifica delle strategie sui dati storici |
