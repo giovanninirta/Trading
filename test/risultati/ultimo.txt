@@ -1,49 +1,53 @@
-### python test_candele_coda_rev1.py
+### python genetico_candele_btc_rev1.py
 
-13 liquide + 17 nuove, dal 2022-06-27 al 2026-12-11; prova fino al 2025-02-28.
-lordo = R medio prima dei costi; netto/prova/verif = R medio dopo i costi; -top10 = senza le 10 migliori.
+BTC dal 2022-08-12 al 2026-12-08. L'algoritmo vede solo la prova fino al 2025-03-16. Validazione su SOL (tutto il periodo).
+16 geni, 2.1e+11 combinazioni.
 
-                                                   ---------------- 13 LIQUIDE ----------------            ||    --------- 17 NUOVE ---------     
-   tf | lato | K | W | contesto              op/a   lordo   netto   prova   verif  -top10   annuo   calo   ||  op/a   netto  -top10   annuo   calo
-   1h | LONG martello | 2 | 0,5 | nessuno    4097  +0,003  -0,267  -0,224  -0,327  -0,279  -99,8%  -100%   ||  4367  -0,319  -0,327 -100,0%  -100%
-   1h | LONG martello | 2 | 0,5 | estremo10  1824  -0,032  -0,273  -0,215  -0,355  -0,290  -96,4%  -100%   ||  1958  -0,295  -0,311  -97,4%  -100%
-   1h | LONG martello | 2 | 1,0 | nessuno    1171  +0,012  -0,185  -0,137  -0,274  -0,210  -79,8%  -100%   ||  1480  -0,217  -0,239  -89,1%  -100%
-   1h | LONG martello | 2 | 1,0 | estremo10   834  -0,014  -0,200  -0,145  -0,303  -0,227  -70,8%  -100%   ||   983  -0,197  -0,228  -74,9%  -100%
-   1h | LONG martello | 3 | 0,5 | nessuno    3296  -0,003  -0,276  -0,221  -0,352  -0,291  -99,6%  -100%   ||  3458  -0,316  -0,326  -99,9%  -100%
-   1h | LONG martello | 3 | 0,5 | estremo10  1373  -0,030  -0,272  -0,202  -0,372  -0,295  -92,2%  -100%   ||  1473  -0,296  -0,317  -94,9%  -100%
-   1h | LONG martello | 3 | 1,0 | nessuno     932  +0,000  -0,198  -0,155  -0,279  -0,228  -76,7%  -100%   ||  1176  -0,223  -0,251  -84,9%  -100%
-   1h | LONG martello | 3 | 1,0 | estremo10   645  -0,029  -0,217  -0,166  -0,315  -0,250  -65,8%   -99%   ||   755  -0,215  -0,254  -70,7%  -100%
+   seme 1 generazione  1: miglior voto -4.96
+   seme 1 generazione  8: miglior voto -2.40
+   seme 1 generazione 15: miglior voto -1.20
+   seme 1 generazione 22: miglior voto -1.20
+   seme 1 generazione 29: miglior voto -0.78
+   seme 1 generazione 35: miglior voto -0.62
+   seme 1: 2h | SHORT | coda sup >= 0,5 corpi e >= 1,0 ATR | corpo <= 1,0 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 2,5 R | tempo 8 candele   [1952 combinazioni, 0 min]
 
-   1h | SHORT stella | 2 | 0,5 | nessuno     3718  +0,057  -0,225  -0,204  -0,252  -0,234  -99,5%  -100%   ||  4111  -0,230  -0,243  -99,8%  -100%
-   1h | SHORT stella | 2 | 0,5 | estremo10   1706  +0,041  -0,221  -0,206  -0,241  -0,239  -93,3%  -100%   ||  1802  -0,191  -0,214  -93,6%  -100%
-   1h | SHORT stella | 2 | 1,0 | nessuno      926  +0,050  -0,159  -0,167  -0,148  -0,188  -67,7%  -100%   ||  1276  -0,123  -0,156  -76,7%  -100%
-   1h | SHORT stella | 2 | 1,0 | estremo10    680  +0,020  -0,184  -0,167  -0,209  -0,219  -60,5%   -99%   ||   842  -0,144  -0,186  -64,2%   -99%
-   1h | SHORT stella | 3 | 0,5 | nessuno     2946  +0,054  -0,231  -0,211  -0,255  -0,241  -98,9%  -100%   ||  3240  -0,238  -0,250  -99,5%  -100%
-   1h | SHORT stella | 3 | 0,5 | estremo10   1279  +0,041  -0,223  -0,221  -0,225  -0,245  -87,5%  -100%   ||  1341  -0,203  -0,230  -88,6%  -100%
-   1h | SHORT stella | 3 | 1,0 | nessuno      728  +0,056  -0,154  -0,149  -0,162  -0,190  -59,7%   -99%   ||  1008  -0,153  -0,185  -74,5%  -100%
-   1h | SHORT stella | 3 | 1,0 | estremo10    523  +0,025  -0,181  -0,159  -0,213  -0,222  -51,3%   -98%   ||   641  -0,149  -0,197  -55,9%   -98%
+   seme 2 generazione  1: miglior voto -4.69
+   seme 2 generazione  8: miglior voto -2.14
+   seme 2 generazione 15: miglior voto -0.68
+   seme 2 generazione 22: miglior voto +0.69
+   seme 2 generazione 29: miglior voto +1.22
+   seme 2 generazione 35: miglior voto +1.36
+   seme 2: 24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele   [3909 combinazioni, 0 min]
 
-   4h | LONG martello | 2 | 0,5 | nessuno    1156  -0,026  -0,173  -0,140  -0,227  -0,196  -76,7%  -100%   ||  1395  -0,160  -0,181  -81,1%  -100%
-   4h | LONG martello | 2 | 0,5 | estremo10   499  -0,066  -0,200  -0,207  -0,191  -0,243  -50,1%   -96%   ||   601  -0,163  -0,201  -52,6%   -97%
-   4h | LONG martello | 2 | 1,0 | nessuno     284  -0,001  -0,108  -0,105  -0,115  -0,168  -17,2%   -63%   ||   370  -0,048  -0,110  -17,6%   -67%
-   4h | LONG martello | 2 | 1,0 | estremo10   193  -0,027  -0,131  -0,142  -0,112  -0,208  -13,8%   -56%   ||   241  -0,045  -0,138   -9,8%   -53%
-   4h | LONG martello | 3 | 0,5 | nessuno     932  -0,013  -0,161  -0,138  -0,200  -0,186  -69,3%  -100%   ||  1098  -0,161  -0,187  -75,7%  -100%
-   4h | LONG martello | 3 | 0,5 | estremo10   374  -0,052  -0,185  -0,201  -0,160  -0,237  -42,0%   -92%   ||   445  -0,157  -0,206  -39,9%   -91%
-   4h | LONG martello | 3 | 1,0 | nessuno     222  -0,001  -0,110  -0,139  -0,054  -0,180  -13,8%   -57%   ||   290  -0,063  -0,140  -14,7%   -58%
-   4h | LONG martello | 3 | 1,0 | estremo10   148  -0,020  -0,125  -0,179  -0,027  -0,217  -10,4%   -47%   ||   183  -0,059  -0,172   -8,9%   -55%
+   seme 3 generazione  1: miglior voto -2.99
+   seme 3 generazione  8: miglior voto -2.71
+   seme 3 generazione 15: miglior voto -2.48
+   seme 3 generazione 22: miglior voto -1.87
+   seme 3 generazione 29: miglior voto -1.01
+   seme 3 generazione 35: miglior voto -1.01
+   seme 3: 2h | SHORT | coda sup >= 1,5 corpi e >= 1,0 ATR | corpo <= 1,6 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele   [5887 combinazioni, 1 min]
 
-   4h | SHORT stella | 2 | 0,5 | nessuno      977  +0,082  -0,072  -0,067  -0,079  -0,099  -55,5%   -99%   ||  1228  -0,004  -0,033  -47,1%   -99%
-   4h | SHORT stella | 2 | 0,5 | estremo10    455  +0,083  -0,066  -0,005  -0,163  -0,112  -27,1%   -84%   ||   539  -0,082  -0,126  -36,1%   -92%
-   4h | SHORT stella | 2 | 1,0 | nessuno      237  +0,017  -0,092  -0,069  -0,129  -0,162  -16,2%   -65%   ||   325  +0,012  -0,074   -2,7%   -51%
-   4h | SHORT stella | 2 | 1,0 | estremo10    167  +0,040  -0,068  -0,008  -0,176  -0,168   -9,0%   -51%   ||   219  -0,037  -0,124   -9,0%   -50%
-   4h | SHORT stella | 3 | 0,5 | nessuno      769  +0,098  -0,058  -0,064  -0,048  -0,088  -39,9%   -94%   ||   969  -0,010  -0,043  -38,8%   -97%
-   4h | SHORT stella | 3 | 0,5 | estremo10    335  +0,075  -0,073  -0,019  -0,156  -0,130  -20,9%   -71%   ||   407  -0,054  -0,114  -25,5%   -85%
-   4h | SHORT stella | 3 | 1,0 | nessuno      178  +0,047  -0,061  -0,027  -0,114  -0,152  -10,2%   -51%   ||   259  +0,009  -0,100   -1,3%   -48%
-   4h | SHORT stella | 3 | 1,0 | estremo10    123  +0,043  -0,065  +0,007  -0,186  -0,196   -5,7%   -39%   ||   169  -0,039  -0,150   -6,7%   -50%
+=== LE MIGLIORI ===
+           voto |  BTC prova: op/a netto annuo calo  |  BTC verifica: op/a netto annuo calo  |  SOL tutto: op/a lordo netto -top10 annuo calo  
+   #1    +1,36 |    15  +1,139   +13,8%    -2%     |    14  +0,124    +1,3%    -4%        |    13  -0,088  -0,146  -0,824    -1,5%   -13%
+      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
+   #2    +1,36 |    15  +1,139   +13,8%    -2%     |    14  +0,124    +1,3%    -4%        |    13  -0,088  -0,146  -0,824    -1,5%   -13%
+      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,4 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
+   #3    +1,36 |    15  +1,139   +13,8%    -2%     |    14  +0,124    +1,3%    -4%        |    13  -0,088  -0,146  -0,824    -1,5%   -13%
+      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
+   #4    +1,22 |    19  +0,929   +13,8%    -2%     |    19  +0,009    +0,0%    -5%        |    20  +0,124  +0,069  -0,333    +0,9%   -11%
+      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | qualsiasi | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
+   #5    -0,62 |    50  +0,170    +6,4%    -4%     |    44  -0,140    -4,6%   -10%        |    34  -0,019  -0,103  -0,262    -2,7%   -16%
+      2h | SHORT | coda sup >= 0,5 corpi e >= 1,0 ATR | corpo <= 1,0 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 2,5 R | tempo 8 candele
+   #6    -0,62 |    50  +0,170    +6,4%    -4%     |    44  -0,146    -4,8%   -10%        |    34  -0,019  -0,103  -0,262    -2,7%   -16%
+      2h | SHORT | coda sup >= 0,5 corpi e >= 1,0 ATR | corpo <= 1,0 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 3,0 R | tempo 8 candele
 
-=== SCELTA (miglior netto in PROVA sulle 13 liquide): 4h | SHORT stella | 3 | 1.0 | estremo10 ===
-   anno per anno               2022    2023    2024    2025    2026
-   13 liquide                 -2,9%   +0,7%   -3,8%   -5,5%  -13,5%
-   17 nuove                  +30,2%  -22,5%  -11,2%   +5,0%  -21,9%
-=== VERDETTO: 17 nuove netto -0,039 R (> +0,05), senza 10 -0,150 (> 0), annuo -6,7 % (> 0), calo -50 % (>= -20); verifica 13 netto -0,186 (> 0) -> BOCCIATA ===
+   controllo a caso su SOL (#1, 30 estrazioni): 13 op/a, netto -0,021 R, annuo -0,2 %, calo -8 %
+
+   anno per anno (#1)      2022    2023    2024    2025    2026
+   BTC                      +0,0%  +22,8%  +14,6%   +3,3%   -1,6%
+   SOL                      -0,6%   +1,7%   -7,0%   -3,6%   +3,5%
+
+=== VERDETTO #1: SOL netto -0,146 R (> +0,05), senza 10 -0,824 (> 0), annuo -1,5 % (> 0), calo -13 % (>= -20), caso -0,021 (serve +0,05 in piu'); BTC verifica netto +0,124 (> 0) -> BOCCIATA ===
+Tempo totale 1 minuti.
 
