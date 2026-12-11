@@ -1,2 +1,2 @@
 # Una riga per test: nome dello script nella cartella test + eventuali parametri.
-test_candele_coda_rev1.py
+genetico_candele_btc_rev1.py
