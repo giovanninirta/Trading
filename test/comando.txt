@@ -1,2 +1,2 @@
 # Una riga per test: nome dello script nella cartella test + eventuali parametri.
-replay_bot_dal_vivo_rev1.py
+test_candele_coda_rev1.py
