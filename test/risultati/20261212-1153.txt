@@ -1,0 +1,73 @@
+### python test_universale_rev1.py
+
+Scarico i dati giornalieri...
+   BTC         4470 giorni da da_yahoo, dal 2014-09-17
+   SOL         2438 giorni da da_yahoo, dal 2020-04-10
+   ETH         3321 giorni da da_yahoo, dal 2017-11-09
+   XRP         3321 giorni da da_yahoo, dal 2017-11-09
+   Oro         5516 giorni da da_yahoo, dal 2005-01-03
+   Petrolio    5518 giorni da da_yahoo, dal 2005-01-03
+   Argento     5517 giorni da da_yahoo, dal 2005-01-03
+   Rame        5520 giorni da da_yahoo, dal 2005-01-03
+   S&P500      5521 giorni da da_yahoo, dal 2005-01-03
+   DAX         5574 giorni da da_yahoo, dal 2005-01-03
+   Nasdaq100   5521 giorni da da_yahoo, dal 2005-01-03
+   Nikkei      5367 giorni da da_yahoo, dal 2005-01-04
+   NVDA        5521 giorni da da_yahoo, dal 2005-01-03
+   AAPL        5521 giorni da da_yahoo, dal 2005-01-03
+   JPM         5521 giorni da da_yahoo, dal 2005-01-03
+   XOM         5521 giorni da da_yahoo, dal 2005-01-03
+   MSFT        5521 giorni da da_yahoo, dal 2005-01-03
+   AMZN        5521 giorni da da_yahoo, dal 2005-01-03
+   KO          5521 giorni da da_yahoo, dal 2005-01-03
+   TSLA        4140 giorni da da_yahoo, dal 2010-06-29
+   EURUSD      5692 giorni da da_yahoo, dal 2005-01-03
+   USDJPY      5692 giorni da da_yahoo, dal 2005-01-03
+   GBPUSD      5704 giorni da da_yahoo, dal 2005-01-03
+   AUDUSD      5353 giorni da da_yahoo, dal 2006-05-15
+
+12 strumenti nel gruppo A, 12 nel gruppo B. R = distanza dello stop; netto = dopo i costi.
+
+=== FAMIGLIA ROTTURA ===
+   variante                  |  A prova: % positivi, R medio  |  VERIFICA (B tutto + A ultimo 40 %)  | per classe (verifica)
+   (20, False, 3,0)          |       67 %    +0,233           |       79 %    +0,123  calo  -32 %      | crip +0,36  mate +0,24  indi -0,01  azio +0,10  valu -0,05
+   (20, False, 5,0)          |       67 %    +0,604           |       79 %    +0,207  calo  -27 %      | crip +0,50  mate +0,28  indi +0,04  azio +0,17  valu +0,08
+   (20, True, 3,0)           |       75 %    +0,344           |       79 %    +0,193  calo  -21 %      | crip +0,46  mate +0,32  indi +0,04  azio +0,17  valu -0,01
+   (20, True, 5,0)           |       75 %    +0,831           |       88 %    +0,333  calo  -26 %      | crip +0,77  mate +0,44  indi +0,12  azio +0,27  valu +0,14
+   (55, False, 3,0)          |       83 %    +0,299           |       67 %    +0,163  calo  -17 %      | crip +0,47  mate +0,38  indi +0,02  azio +0,11  valu -0,12
+   (55, False, 5,0)          |       83 %    +0,658           |       83 %    +0,304  calo  -19 %      | crip +0,76  mate +0,44  indi +0,09  azio +0,24  valu +0,07
+   (55, True, 3,0)           |       83 %    +0,360           |       71 %    +0,184  calo  -16 %      | crip +0,50  mate +0,42  indi +0,03  azio +0,14  valu -0,12
+   (55, True, 5,0)           |       75 %    +0,782           |       83 %    +0,347  calo  -19 %      | crip +0,85  mate +0,50  indi +0,14  azio +0,25  valu +0,09
+   (100, False, 3,0)         |       92 %    +0,324           |       71 %    +0,190  calo  -14 %      | crip +0,35  mate +0,47  indi +0,04  azio +0,20  valu -0,12
+   (100, False, 5,0)         |       92 %    +0,740           |       79 %    +0,329  calo  -15 %      | crip +0,47  mate +0,56  indi +0,15  azio +0,33  valu +0,14
+   (100, True, 3,0)          |       92 %    +0,326           |       71 %    +0,187  calo  -14 %      | crip +0,33  mate +0,46  indi +0,03  azio +0,21  valu -0,12
+   (100, True, 5,0)          |       83 %    +0,741           |       79 %    +0,322  calo  -15 %      | crip +0,46  mate +0,53  indi +0,14  azio +0,33  valu +0,14
+   SCELTA in prova: (20, True, 5.0)
+   per strumento (verifica, R netto medio):  BTC +0,98  SOL +0,08  ETH +1,21  XRP +0,82  Oro +0,71  Petrolio +0,19  Argento +0,59  Rame +0,26  S&P500 +0,18  DAX -0,36  Nasdaq100 +0,41  Nikkei +0,23  NVDA +0,87  AAPL +0,41  JPM +0,00  XOM +0,21  MSFT +0,09  AMZN +0,34  KO -0,29  TSLA +0,49  EURUSD +0,29  USDJPY +0,17  GBPUSD -0,02  AUDUSD +0,14
+   VERDETTO: positivi 88 % (>= 70), R medio +0,333 (> +0,05), classi tutte positive: si, calo portafoglio -26 % (>= -20), annuo portafoglio +8,0 %, a caso R medio +0,170 (serve +0,05 in piu') -> BOCCIATA
+
+=== FAMIGLIA MEDIA ===
+   variante                  |  A prova: % positivi, R medio  |  VERIFICA (B tutto + A ultimo 40 %)  | per classe (verifica)
+   (50, None)                |       58 %    +0,266           |       75 %    +0,055  calo  -66 %      | crip +0,24  mate +0,03  indi -0,00  azio +0,04  valu -0,02
+   (50, 5,0)                 |       50 %    +0,161           |       75 %    +0,062  calo  -54 %      | crip +0,26  mate +0,05  indi +0,02  azio +0,03  valu -0,02
+   (100, None)               |       67 %    +0,268           |       58 %    +0,069  calo  -51 %      | crip +0,23  mate +0,05  indi +0,02  azio +0,04  valu +0,03
+   (100, 5,0)                |       58 %    +0,174           |       71 %    +0,053  calo  -40 %      | crip +0,21  mate +0,02  indi +0,03  azio +0,02  valu +0,02
+   (200, None)               |       83 %    +2,122           |       83 %    +0,268  calo  -26 %      | crip +0,58  mate +0,14  indi +0,12  azio +0,36  valu +0,05
+   (200, 5,0)                |       67 %    +0,167           |       79 %    +0,119  calo  -26 %      | crip +0,31  mate +0,04  indi +0,08  azio +0,14  valu +0,01
+   SCELTA in prova: (200, None)
+   per strumento (verifica, R netto medio):  BTC +0,67  SOL -0,01  ETH +1,57  XRP +0,09  Oro +0,57  Petrolio -0,12  Argento +0,04  Rame +0,06  S&P500 +0,12  DAX +0,01  Nasdaq100 +0,25  Nikkei +0,09  NVDA +1,83  AAPL +0,29  JPM +0,23  XOM +0,12  MSFT +0,13  AMZN +0,11  KO -0,02  TSLA +0,17  EURUSD +0,13  USDJPY -0,03  GBPUSD +0,05  AUDUSD +0,06
+   VERDETTO: positivi 83 % (>= 70), R medio +0,268 (> +0,05), classi tutte positive: si, calo portafoglio -26 % (>= -20), annuo portafoglio +2,0 %, a caso R medio +0,274 (serve +0,05 in piu') -> BOCCIATA
+
+=== FAMIGLIA PULLBACK ===
+   variante                  |  A prova: % positivi, R medio  |  VERIFICA (B tutto + A ultimo 40 %)  | per classe (verifica)
+   (5, 'entrambi')           |       58 %    +0,024           |       75 %    +0,057  calo   -9 %      | crip -0,01  mate +0,00  indi +0,15  azio +0,07  valu +0,06
+   (5, 'solo long')          |       67 %    +0,060           |       92 %    +0,092  calo   -8 %      | crip +0,11  mate +0,05  indi +0,15  azio +0,12  valu -0,00
+   (10, 'entrambi')          |       67 %    +0,026           |       62 %    +0,023  calo  -14 %      | crip -0,03  mate +0,01  indi +0,09  azio +0,04  valu -0,01
+   (10, 'solo long')         |       67 %    +0,041           |       79 %    +0,039  calo   -9 %      | crip +0,01  mate +0,04  indi +0,09  azio +0,07  valu -0,07
+   (20, 'entrambi')          |       75 %    +0,034           |       54 %    +0,007  calo  -18 %      | crip -0,03  mate +0,03  indi +0,06  azio +0,00  valu -0,03
+   (20, 'solo long')         |       92 %    +0,052           |       75 %    +0,022  calo  -14 %      | crip -0,03  mate +0,04  indi +0,07  azio +0,04  valu -0,03
+   SCELTA in prova: (5, 'solo long')
+   per strumento (verifica, R netto medio):  BTC +0,21  SOL +0,00  ETH +0,08  XRP +0,16  Oro +0,04  Petrolio +0,05  Argento +0,07  Rame +0,06  S&P500 +0,30  DAX +0,04  Nasdaq100 +0,19  Nikkei +0,09  NVDA +0,31  AAPL +0,04  JPM +0,01  XOM +0,06  MSFT +0,17  AMZN +0,11  KO +0,09  TSLA +0,15  EURUSD -0,04  USDJPY +0,03  GBPUSD -0,03  AUDUSD +0,02
+   VERDETTO: positivi 92 % (>= 70), R medio +0,092 (> +0,05), classi tutte positive: no, calo portafoglio -8 % (>= -20), annuo portafoglio +2,7 %, a caso R medio +0,002 (serve +0,05 in piu') -> BOCCIATA
+
+

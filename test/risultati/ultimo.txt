@@ -1,67 +1,73 @@
-### python test_tre_famiglie_rev1.py
+### python test_universale_rev1.py
 
-12 liquide + 17 nuove, dal 2022-10-12 al 2026-12-10; prova fino al 2025-04-11.
-Colonne: op/a, lordo, netto (R per operazione dopo i costi), prova, verifica, senza le 10 migliori, annuo, calo.
+Scarico i dati giornalieri...
+   BTC         4470 giorni da da_yahoo, dal 2014-09-17
+   SOL         2438 giorni da da_yahoo, dal 2020-04-10
+   ETH         3321 giorni da da_yahoo, dal 2017-11-09
+   XRP         3321 giorni da da_yahoo, dal 2017-11-09
+   Oro         5516 giorni da da_yahoo, dal 2005-01-03
+   Petrolio    5518 giorni da da_yahoo, dal 2005-01-03
+   Argento     5517 giorni da da_yahoo, dal 2005-01-03
+   Rame        5520 giorni da da_yahoo, dal 2005-01-03
+   S&P500      5521 giorni da da_yahoo, dal 2005-01-03
+   DAX         5574 giorni da da_yahoo, dal 2005-01-03
+   Nasdaq100   5521 giorni da da_yahoo, dal 2005-01-03
+   Nikkei      5367 giorni da da_yahoo, dal 2005-01-04
+   NVDA        5521 giorni da da_yahoo, dal 2005-01-03
+   AAPL        5521 giorni da da_yahoo, dal 2005-01-03
+   JPM         5521 giorni da da_yahoo, dal 2005-01-03
+   XOM         5521 giorni da da_yahoo, dal 2005-01-03
+   MSFT        5521 giorni da da_yahoo, dal 2005-01-03
+   AMZN        5521 giorni da da_yahoo, dal 2005-01-03
+   KO          5521 giorni da da_yahoo, dal 2005-01-03
+   TSLA        4140 giorni da da_yahoo, dal 2010-06-29
+   EURUSD      5692 giorni da da_yahoo, dal 2005-01-03
+   USDJPY      5692 giorni da da_yahoo, dal 2005-01-03
+   GBPUSD      5704 giorni da da_yahoo, dal 2005-01-03
+   AUDUSD      5353 giorni da da_yahoo, dal 2006-05-15
 
-=== A TREND ===
-   variante                                      ---------------- 12 LIQUIDE ----------------           ||                     ---- 17 NUOVE ----                      
-                                          op/a   lordo   netto   prova   verif  -top10   annuo   calo  || op/a   lordo   netto   prova   verif  -top10   annuo   calo
-   tf 4h | N 20 | BTC no | trail 3.0       304  +0,087  -0,031  +0,020  -0,116  -0,116  -12,4%   -51%  ||  359  +0,008  -0,137  -0,133  -0,143  -0,215  -34,9%   -85%
-   tf 4h | N 20 | BTC no | trail 5.0       252  +0,252  +0,039  +0,103  -0,068  -0,149   -1,8%   -49%  ||  305  +0,196  -0,111  -0,063  -0,183  -0,305  -30,7%   -79%
-   tf 4h | N 20 | BTC si | trail 3.0       212  +0,151  +0,045  +0,094  -0,043  -0,072   +2,3%   -37%  ||  245  +0,094  -0,046  -0,072  -0,003  -0,157  -12,6%   -63%
-   tf 4h | N 20 | BTC si | trail 5.0       170  +0,429  +0,193  +0,267  +0,056  -0,074  +17,9%   -34%  ||  206  +0,418  -0,009  -0,038  +0,038  -0,247   -9,4%   -55%
-   tf 4h | N 55 | BTC no | trail 3.0       206  +0,089  +0,006  -0,039  +0,093  -0,097   -2,8%   -43%  ||  236  -0,014  -0,111  -0,116  -0,102  -0,223  -20,8%   -70%
-   tf 4h | N 55 | BTC no | trail 5.0       169  +0,303  +0,225  +0,248  +0,180  -0,143  +18,8%   -40%  ||  199  +0,231  +0,142  +0,253  -0,042  -0,269   +0,9%   -43%
-   tf 4h | N 55 | BTC si | trail 3.0       159  +0,112  +0,052  +0,019  +0,116  -0,076   +2,9%   -36%  ||  179  +0,035  -0,022  -0,052  +0,038  -0,164   -5,9%   -46%
-   tf 4h | N 55 | BTC si | trail 5.0       127  +0,421  +0,400  +0,436  +0,328  -0,093  +30,9%   -33%  ||  148  +0,366  +0,359  +0,445  +0,192  -0,196  +21,9%   -41%
-   tf 24h | N 20 | BTC no | trail 3.0       54  +0,176  +0,036  -0,022  +0,164  -0,182   +0,7%   -18%  ||   59  +0,083  -0,024  -0,018  -0,034  -0,332   -2,1%   -19%
-   tf 24h | N 20 | BTC no | trail 5.0       37  +0,715  +0,402  +0,551  +0,118  -0,235   +9,2%   -15%  ||   46  +0,296  +0,303  +0,610  -0,170  -0,420   +7,9%   -17%
-   tf 24h | N 20 | BTC si | trail 3.0       47  +0,238  +0,115  +0,047  +0,253  -0,142   +3,4%   -16%  ||   52  +0,118  +0,073  +0,123  -0,012  -0,306   +1,6%   -17%
-   tf 24h | N 20 | BTC si | trail 5.0       33  +0,802  +0,443  +0,643  +0,105  -0,248   +9,6%   -12%  ||   40  +0,359  +0,482  +0,870  -0,128  -0,377  +11,9%   -17%
-   tf 24h | N 55 | BTC no | trail 3.0       37  +0,115  +0,179  +0,117  +0,319  -0,192   +4,3%   -12%  ||   38  -0,081  -0,147  -0,081  -0,259  -0,479   -4,3%   -20%
-   tf 24h | N 55 | BTC no | trail 5.0       26  +0,465  +0,444  +0,471  +0,388  -0,325   +7,7%   -11%  ||   32  +0,184  -0,006  +0,281  -0,410  -0,553   -1,0%   -25%
-   tf 24h | N 55 | BTC si | trail 3.0       35  +0,106  +0,176  +0,144  +0,242  -0,208   +4,0%   -11%  ||   37  -0,072  -0,133  -0,072  -0,245  -0,476   -3,8%   -19%
-   tf 24h | N 55 | BTC si | trail 5.0       25  +0,458  +0,441  +0,553  +0,232  -0,343   +7,1%   -10%  ||   31  +0,202  +0,018  +0,297  -0,392  -0,545   -0,5%   -24%
-   SCELTA in prova: tf 24h | N 20 | BTC si | trail 5.0
-      anno per anno 2022 2023 2024 2025 2026:  12 liquide      +3%     -4%    +48%     +0%     -0%  |  17 nuove      -3%     +4%    +74%     +1%    -10%
-   VERDETTO: 17 nuove netto +0,482 (> +0,05), senza 10 -0,377 (> 0), annuo +11,9 % (> 0), calo -17 % (>= -20), a caso +0,081 (+0,05 in piu'); verifica 12 +0,105 (> 0) -> BOCCIATA
+12 strumenti nel gruppo A, 12 nel gruppo B. R = distanza dello stop; netto = dopo i costi.
 
-=== B PULLBACK ===
-   variante                                      ---------------- 12 LIQUIDE ----------------           ||                     ---- 17 NUOVE ----                      
-                                          op/a   lordo   netto   prova   verif  -top10   annuo   calo  || op/a   lordo   netto   prova   verif  -top10   annuo   calo
-   tf 4h | RSI2 < 5 | uscita trail | BTC no  174  +0,010  -0,092  -0,040  -0,180  -0,179  -13,0%   -56%  ||  190  +0,013  -0,036  -0,009  -0,078  -0,114   -7,2%   -45%
-   tf 4h | RSI2 < 5 | uscita trail | BTC si  131  +0,055  -0,026  +0,051  -0,174  -0,140   -4,1%   -46%  ||  152  +0,047  +0,030  +0,049  -0,005  -0,068   +1,2%   -30%
-   tf 4h | RSI2 < 5 | uscita media5 | BTC no  204  +0,024  -0,041  -0,034  -0,052  -0,070   -6,6%   -32%  ||  229  +0,025  -0,035  -0,005  -0,082  -0,054   -6,3%   -35%
-   tf 4h | RSI2 < 5 | uscita media5 | BTC si  155  +0,046  -0,009  -0,001  -0,023  -0,046   -1,4%   -21%  ||  184  +0,046  -0,004  +0,040  -0,081  -0,027   -1,1%   -27%
-   tf 4h | RSI2 < 15 | uscita trail | BTC no  327  +0,006  -0,100  -0,041  -0,203  -0,152  -24,3%   -74%  ||  350  +0,006  -0,101  -0,041  -0,198  -0,143  -26,7%   -77%
-   tf 4h | RSI2 < 15 | uscita trail | BTC si  244  +0,064  -0,032  +0,025  -0,136  -0,100   -8,2%   -53%  ||  266  +0,029  -0,065  -0,015  -0,156  -0,118  -15,5%   -62%
-   tf 4h | RSI2 < 15 | uscita media5 | BTC no  590  +0,008  -0,054  -0,042  -0,075  -0,071  -22,4%   -65%  ||  637  +0,035  -0,039  -0,016  -0,076  -0,050  -18,7%   -66%
-   tf 4h | RSI2 < 15 | uscita media5 | BTC si  446  +0,024  -0,030  -0,015  -0,057  -0,051  -10,5%   -43%  ||  489  +0,045  -0,021  +0,008  -0,071  -0,035   -9,0%   -57%
-   tf 24h | RSI2 < 5 | uscita trail | BTC no   27  -0,098  -0,111  -0,120  -0,096  -0,412   -2,6%   -12%  ||   22  -0,229  -0,162  -0,071  -0,261  -0,452   -2,8%   -18%
-   tf 24h | RSI2 < 5 | uscita trail | BTC si   17  -0,143  -0,170  -0,178  -0,154  -0,563   -2,4%   -12%  ||   18  -0,228  -0,148  -0,111  -0,190  -0,506   -2,1%   -16%
-   tf 24h | RSI2 < 5 | uscita media5 | BTC no   31  -0,045  -0,085  -0,078  -0,097  -0,150   -2,0%    -9%  ||   28  -0,030  -0,037  -0,106  +0,043  -0,104   -0,8%    -7%
-   tf 24h | RSI2 < 5 | uscita media5 | BTC si   19  -0,024  -0,071  -0,041  -0,133  -0,171   -1,0%    -8%  ||   20  +0,025  +0,018  -0,059  +0,111  -0,072   +0,2%    -6%
-   tf 24h | RSI2 < 15 | uscita trail | BTC no   51  +0,093  +0,113  +0,188  -0,035  -0,155   +3,5%   -15%  ||   46  -0,096  -0,105  -0,143  -0,053  -0,311   -4,0%   -26%
-   tf 24h | RSI2 < 15 | uscita trail | BTC si   42  +0,045  +0,098  +0,235  -0,180  -0,202   +2,3%   -17%  ||   40  -0,099  -0,087  -0,089  -0,085  -0,322   -2,9%   -26%
-   tf 24h | RSI2 < 15 | uscita media5 | BTC no   91  -0,002  -0,027  -0,023  -0,036  -0,072   -2,0%   -17%  ||   84  +0,066  +0,031  +0,033  +0,028  -0,032   +1,7%   -14%
-   tf 24h | RSI2 < 15 | uscita media5 | BTC si   64  +0,039  +0,010  +0,030  -0,025  -0,047   +0,3%   -17%  ||   62  +0,104  +0,070  +0,095  +0,030  -0,014   +3,0%   -14%
-   SCELTA in prova: tf 24h | RSI2 < 15 | uscita trail | BTC si
-      anno per anno 2022 2023 2024 2025 2026:  12 liquide      -1%    +15%     +7%    -12%     +3%  |  17 nuove      +0%     +9%    -12%    -10%     +3%
-   VERDETTO: 17 nuove netto -0,087 (> +0,05), senza 10 -0,322 (> 0), annuo -2,9 % (> 0), calo -26 % (>= -20), a caso -0,143 (+0,05 in piu'); verifica 12 -0,180 (> 0) -> BOCCIATA
+=== FAMIGLIA ROTTURA ===
+   variante                  |  A prova: % positivi, R medio  |  VERIFICA (B tutto + A ultimo 40 %)  | per classe (verifica)
+   (20, False, 3,0)          |       67 %    +0,233           |       79 %    +0,123  calo  -32 %      | crip +0,36  mate +0,24  indi -0,01  azio +0,10  valu -0,05
+   (20, False, 5,0)          |       67 %    +0,604           |       79 %    +0,207  calo  -27 %      | crip +0,50  mate +0,28  indi +0,04  azio +0,17  valu +0,08
+   (20, True, 3,0)           |       75 %    +0,344           |       79 %    +0,193  calo  -21 %      | crip +0,46  mate +0,32  indi +0,04  azio +0,17  valu -0,01
+   (20, True, 5,0)           |       75 %    +0,831           |       88 %    +0,333  calo  -26 %      | crip +0,77  mate +0,44  indi +0,12  azio +0,27  valu +0,14
+   (55, False, 3,0)          |       83 %    +0,299           |       67 %    +0,163  calo  -17 %      | crip +0,47  mate +0,38  indi +0,02  azio +0,11  valu -0,12
+   (55, False, 5,0)          |       83 %    +0,658           |       83 %    +0,304  calo  -19 %      | crip +0,76  mate +0,44  indi +0,09  azio +0,24  valu +0,07
+   (55, True, 3,0)           |       83 %    +0,360           |       71 %    +0,184  calo  -16 %      | crip +0,50  mate +0,42  indi +0,03  azio +0,14  valu -0,12
+   (55, True, 5,0)           |       75 %    +0,782           |       83 %    +0,347  calo  -19 %      | crip +0,85  mate +0,50  indi +0,14  azio +0,25  valu +0,09
+   (100, False, 3,0)         |       92 %    +0,324           |       71 %    +0,190  calo  -14 %      | crip +0,35  mate +0,47  indi +0,04  azio +0,20  valu -0,12
+   (100, False, 5,0)         |       92 %    +0,740           |       79 %    +0,329  calo  -15 %      | crip +0,47  mate +0,56  indi +0,15  azio +0,33  valu +0,14
+   (100, True, 3,0)          |       92 %    +0,326           |       71 %    +0,187  calo  -14 %      | crip +0,33  mate +0,46  indi +0,03  azio +0,21  valu -0,12
+   (100, True, 5,0)          |       83 %    +0,741           |       79 %    +0,322  calo  -15 %      | crip +0,46  mate +0,53  indi +0,14  azio +0,33  valu +0,14
+   SCELTA in prova: (20, True, 5.0)
+   per strumento (verifica, R netto medio):  BTC +0,98  SOL +0,08  ETH +1,21  XRP +0,82  Oro +0,71  Petrolio +0,19  Argento +0,59  Rame +0,26  S&P500 +0,18  DAX -0,36  Nasdaq100 +0,41  Nikkei +0,23  NVDA +0,87  AAPL +0,41  JPM +0,00  XOM +0,21  MSFT +0,09  AMZN +0,34  KO -0,29  TSLA +0,49  EURUSD +0,29  USDJPY +0,17  GBPUSD -0,02  AUDUSD +0,14
+   VERDETTO: positivi 88 % (>= 70), R medio +0,333 (> +0,05), classi tutte positive: si, calo portafoglio -26 % (>= -20), annuo portafoglio +8,0 %, a caso R medio +0,170 (serve +0,05 in piu') -> BOCCIATA
 
-=== C ROTAZIONE ===
-   variante                                      ---------------- 12 LIQUIDE ----------------           ||                     ---- 17 NUOVE ----                      
-                                          op/a   lordo   netto   prova   verif  -top10   annuo   calo  || op/a   lordo   netto   prova   verif  -top10   annuo   calo
-   1g | forza 14 g | ogni 7 g | BTC no      85  +0,049  +0,015  +0,032  -0,011  -0,072   +0,7%   -16%  ||   84  -0,055  -0,089  -0,004  -0,198  -0,193   -5,7%   -28%
-   1g | forza 14 g | ogni 7 g | BTC si      50  +0,104  +0,072  +0,113  -0,000  -0,067   +2,5%    -9%  ||   49  +0,067  +0,034  +0,129  -0,106  -0,155   +1,0%   -11%
-   1g | forza 14 g | ogni 14 g | BTC no     53  +0,167  +0,121  +0,198  +0,008  -0,043   +4,6%    -9%  ||   52  -0,126  -0,168  -0,079  -0,279  -0,350   -6,7%   -31%
-   1g | forza 14 g | ogni 14 g | BTC si     32  +0,219  +0,175  +0,151  +0,219  -0,080   +4,1%    -5%  ||   29  -0,066  -0,107  -0,113  -0,098  -0,362   -2,4%   -13%
-   1g | forza 30 g | ogni 7 g | BTC no      80  +0,038  +0,003  -0,002  +0,011  -0,074   -0,0%   -10%  ||   73  -0,043  -0,076  +0,040  -0,207  -0,196   -4,4%   -23%
-   1g | forza 30 g | ogni 7 g | BTC si      48  +0,054  +0,022  +0,051  -0,025  -0,105   +0,6%    -9%  ||   46  +0,069  +0,036  +0,179  -0,151  -0,150   +1,0%   -11%
-   1g | forza 30 g | ogni 14 g | BTC no     46  +0,041  -0,005  +0,031  -0,063  -0,138   -0,4%   -12%  ||   42  -0,163  -0,204  -0,195  -0,216  -0,365   -6,4%   -24%
-   1g | forza 30 g | ogni 14 g | BTC si     29  +0,066  +0,025  +0,017  +0,038  -0,187   +0,4%    -6%  ||   27  -0,098  -0,138  -0,112  -0,174  -0,376   -2,9%   -12%
-   SCELTA in prova: 1g | forza 14 g | ogni 14 g | BTC no
-      anno per anno 2022 2023 2024 2025 2026:  12 liquide      +1%    +14%    +11%     -3%     -3%  |  17 nuove      -3%     +1%     -1%    -12%    -12%
-   VERDETTO: 17 nuove netto -0,168 (> +0,05), senza 10 -0,350 (> 0), annuo -6,7 % (> 0), calo -31 % (>= -20), a caso -0,060 (+0,05 in piu'); verifica 12 +0,008 (> 0) -> BOCCIATA
+=== FAMIGLIA MEDIA ===
+   variante                  |  A prova: % positivi, R medio  |  VERIFICA (B tutto + A ultimo 40 %)  | per classe (verifica)
+   (50, None)                |       58 %    +0,266           |       75 %    +0,055  calo  -66 %      | crip +0,24  mate +0,03  indi -0,00  azio +0,04  valu -0,02
+   (50, 5,0)                 |       50 %    +0,161           |       75 %    +0,062  calo  -54 %      | crip +0,26  mate +0,05  indi +0,02  azio +0,03  valu -0,02
+   (100, None)               |       67 %    +0,268           |       58 %    +0,069  calo  -51 %      | crip +0,23  mate +0,05  indi +0,02  azio +0,04  valu +0,03
+   (100, 5,0)                |       58 %    +0,174           |       71 %    +0,053  calo  -40 %      | crip +0,21  mate +0,02  indi +0,03  azio +0,02  valu +0,02
+   (200, None)               |       83 %    +2,122           |       83 %    +0,268  calo  -26 %      | crip +0,58  mate +0,14  indi +0,12  azio +0,36  valu +0,05
+   (200, 5,0)                |       67 %    +0,167           |       79 %    +0,119  calo  -26 %      | crip +0,31  mate +0,04  indi +0,08  azio +0,14  valu +0,01
+   SCELTA in prova: (200, None)
+   per strumento (verifica, R netto medio):  BTC +0,67  SOL -0,01  ETH +1,57  XRP +0,09  Oro +0,57  Petrolio -0,12  Argento +0,04  Rame +0,06  S&P500 +0,12  DAX +0,01  Nasdaq100 +0,25  Nikkei +0,09  NVDA +1,83  AAPL +0,29  JPM +0,23  XOM +0,12  MSFT +0,13  AMZN +0,11  KO -0,02  TSLA +0,17  EURUSD +0,13  USDJPY -0,03  GBPUSD +0,05  AUDUSD +0,06
+   VERDETTO: positivi 83 % (>= 70), R medio +0,268 (> +0,05), classi tutte positive: si, calo portafoglio -26 % (>= -20), annuo portafoglio +2,0 %, a caso R medio +0,274 (serve +0,05 in piu') -> BOCCIATA
+
+=== FAMIGLIA PULLBACK ===
+   variante                  |  A prova: % positivi, R medio  |  VERIFICA (B tutto + A ultimo 40 %)  | per classe (verifica)
+   (5, 'entrambi')           |       58 %    +0,024           |       75 %    +0,057  calo   -9 %      | crip -0,01  mate +0,00  indi +0,15  azio +0,07  valu +0,06
+   (5, 'solo long')          |       67 %    +0,060           |       92 %    +0,092  calo   -8 %      | crip +0,11  mate +0,05  indi +0,15  azio +0,12  valu -0,00
+   (10, 'entrambi')          |       67 %    +0,026           |       62 %    +0,023  calo  -14 %      | crip -0,03  mate +0,01  indi +0,09  azio +0,04  valu -0,01
+   (10, 'solo long')         |       67 %    +0,041           |       79 %    +0,039  calo   -9 %      | crip +0,01  mate +0,04  indi +0,09  azio +0,07  valu -0,07
+   (20, 'entrambi')          |       75 %    +0,034           |       54 %    +0,007  calo  -18 %      | crip -0,03  mate +0,03  indi +0,06  azio +0,00  valu -0,03
+   (20, 'solo long')         |       92 %    +0,052           |       75 %    +0,022  calo  -14 %      | crip -0,03  mate +0,04  indi +0,07  azio +0,04  valu -0,03
+   SCELTA in prova: (5, 'solo long')
+   per strumento (verifica, R netto medio):  BTC +0,21  SOL +0,00  ETH +0,08  XRP +0,16  Oro +0,04  Petrolio +0,05  Argento +0,07  Rame +0,06  S&P500 +0,30  DAX +0,04  Nasdaq100 +0,19  Nikkei +0,09  NVDA +0,31  AAPL +0,04  JPM +0,01  XOM +0,06  MSFT +0,17  AMZN +0,11  KO +0,09  TSLA +0,15  EURUSD -0,04  USDJPY +0,03  GBPUSD -0,03  AUDUSD +0,02
+   VERDETTO: positivi 92 % (>= 70), R medio +0,092 (> +0,05), classi tutte positive: no, calo portafoglio -8 % (>= -20), annuo portafoglio +2,7 %, a caso R medio +0,002 (serve +0,05 in piu') -> BOCCIATA
 
 
