@@ -227,7 +227,7 @@ def main():
                 f = {k: (a[k] if rng.random() < 0.5 else b[k]) for k in GENI}
                 for k, vals in GENI.items():
                     if rng.random() < 0.12:
-                        j = vals.index(f[k])
+                        j = min(range(len(vals)), key=lambda x: abs(vals[x] - f[k]) if isinstance(f[k], (int, float)) else 0)
                         f[k] = vals[max(0, min(len(vals) - 1, j + rng.choice((-2, -1, 1, 2))))] if rng.random() < 0.7 else rng.choice(vals)
                 nuova.append(f)
             pop = nuova
