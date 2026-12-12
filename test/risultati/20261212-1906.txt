@@ -1,0 +1,49 @@
+### python ritest_intracandela_mercati_rev1.py
+
+Scarico i dati (giornalieri e orari)...
+   Oro          materie   731 giorni con dati orari, 7 rotture analizzate
+   Petrolio     materie   730 giorni con dati orari, 8 rotture analizzate
+   Argento      materie   731 giorni con dati orari, 11 rotture analizzate
+   Rame         materie   731 giorni con dati orari, 11 rotture analizzate
+   S&P500       indici    730 giorni con dati orari, 8 rotture analizzate
+   DAX          indici    729 giorni con dati orari, 20 rotture analizzate
+   Nasdaq100    indici    730 giorni con dati orari, 9 rotture analizzate
+   Nikkei       indici    729 giorni con dati orari, 12 rotture analizzate
+   NVDA         azioni    730 giorni con dati orari, 5 rotture analizzate
+   AAPL         azioni    730 giorni con dati orari, 9 rotture analizzate
+   JPM          azioni    730 giorni con dati orari, 8 rotture analizzate
+   XOM          azioni    730 giorni con dati orari, 10 rotture analizzate
+   MSFT         azioni    730 giorni con dati orari, 7 rotture analizzate
+   AMZN         azioni    730 giorni con dati orari, 11 rotture analizzate
+   KO           azioni    730 giorni con dati orari, 14 rotture analizzate
+   TSLA         azioni    730 giorni con dati orari, 8 rotture analizzate
+   EURUSD       valute    819 giorni con dati orari, 7 rotture analizzate
+   USDJPY       valute    819 giorni con dati orari, 9 rotture analizzate
+   GBPUSD       valute    819 giorni con dati orari, 7 rotture analizzate
+   AUDUSD       valute    819 giorni con dati orari, 5 rotture analizzate
+   Platino      materie   730 giorni con dati orari, 9 rotture analizzate
+   GasNaturale  materie   730 giorni con dati orari, 7 rotture analizzate
+   Grano        materie   724 giorni con dati orari, 7 rotture analizzate
+   CAC40        indici    729 giorni con dati orari, 12 rotture analizzate
+   FTSE100      indici    729 giorni con dati orari, 12 rotture analizzate
+   HangSeng     indici    730 giorni con dati orari, 9 rotture analizzate
+   GOOGL        azioni    730 giorni con dati orari, 5 rotture analizzate
+   META         azioni    730 giorni con dati orari, 8 rotture analizzate
+   WMT          azioni    730 giorni con dati orari, 10 rotture analizzate
+   JNJ          azioni    730 giorni con dati orari, 11 rotture analizzate
+   USDCHF       valute    819 giorni con dati orari, 4 rotture analizzate
+   NZDUSD       valute    819 giorni con dati orari, 6 rotture analizzate
+   USDCAD       valute    819 giorni con dati orari, 10 rotture analizzate
+
+296 rotture con dati orari. R netti con costi e finanziamento.
+
+             rott.  % rit.    R CON  R SENZA        A        B        C        D
+                           (subito) (subito)             ---- R per segnale ----
+   TUTTI       296     32%   -0,396   +0,385   +0,131   -0,128   +0,260   +0,134
+   materie      60     37%   -0,779   +1,963   +0,957   -0,286   +1,243   +1,604
+   indici       82     46%   -0,347   -0,074   -0,200   -0,161   -0,040   -0,253
+   azioni      106      0%   +0,000   +0,116   +0,116   +0,000   +0,116   -0,228
+   valute       48     75%   -0,213   -0,559   -0,300   -0,160   -0,140   -0,245
+
+=== VERDETTO: B -0,128 contro A +0,131 (serve B > A); CON -0,396 contro SENZA +0,385 (serve +0,20); classi con CON > SENZA: 1 su 4 (serve >= 3) -> NON CONFERMATA ===
+

@@ -1,24 +1,49 @@
-### python analisi_ritest_intracandela_rev1.py
+### python ritest_intracandela_mercati_rev1.py
 
-=== GIORNALIERO (dentro: 1 ora): 127 segnali in scoperta, 278 in conferma (prova fino al 2025-02-27) ===
-   scoperta : ritest gia' dentro la candela nel 72 % dei casi | entrando subito: CON ritest +1,441 R (92), SENZA ritest -0,209 R (35); limite eseguito sui SENZA: 74 %
-   conferma : ritest gia' dentro la candela nel 77 % dei casi | entrando subito: CON ritest +0,139 R (214), SENZA ritest -0,207 R (64); limite eseguito sui SENZA: 72 %
-   R PER SEGNALE                                 scoperta  conferma
-   A subito sempre (oggi)                          +0,986    +0,060
-   B solo con ritest dentro, subito                +1,044    +0,107
-   C solo senza ritest dentro, subito              -0,058    -0,048
-   D con ritest: subito / senza: aspetta           +0,918    +0,123
-   E con ritest: aspetta / senza: subito           +1,325    -0,250
+Scarico i dati (giornalieri e orari)...
+   Oro          materie   731 giorni con dati orari, 7 rotture analizzate
+   Petrolio     materie   730 giorni con dati orari, 8 rotture analizzate
+   Argento      materie   731 giorni con dati orari, 11 rotture analizzate
+   Rame         materie   731 giorni con dati orari, 11 rotture analizzate
+   S&P500       indici    730 giorni con dati orari, 8 rotture analizzate
+   DAX          indici    729 giorni con dati orari, 20 rotture analizzate
+   Nasdaq100    indici    730 giorni con dati orari, 9 rotture analizzate
+   Nikkei       indici    729 giorni con dati orari, 12 rotture analizzate
+   NVDA         azioni    730 giorni con dati orari, 5 rotture analizzate
+   AAPL         azioni    730 giorni con dati orari, 9 rotture analizzate
+   JPM          azioni    730 giorni con dati orari, 8 rotture analizzate
+   XOM          azioni    730 giorni con dati orari, 10 rotture analizzate
+   MSFT         azioni    730 giorni con dati orari, 7 rotture analizzate
+   AMZN         azioni    730 giorni con dati orari, 11 rotture analizzate
+   KO           azioni    730 giorni con dati orari, 14 rotture analizzate
+   TSLA         azioni    730 giorni con dati orari, 8 rotture analizzate
+   EURUSD       valute    819 giorni con dati orari, 7 rotture analizzate
+   USDJPY       valute    819 giorni con dati orari, 9 rotture analizzate
+   GBPUSD       valute    819 giorni con dati orari, 7 rotture analizzate
+   AUDUSD       valute    819 giorni con dati orari, 5 rotture analizzate
+   Platino      materie   730 giorni con dati orari, 9 rotture analizzate
+   GasNaturale  materie   730 giorni con dati orari, 7 rotture analizzate
+   Grano        materie   724 giorni con dati orari, 7 rotture analizzate
+   CAC40        indici    729 giorni con dati orari, 12 rotture analizzate
+   FTSE100      indici    729 giorni con dati orari, 12 rotture analizzate
+   HangSeng     indici    730 giorni con dati orari, 9 rotture analizzate
+   GOOGL        azioni    730 giorni con dati orari, 5 rotture analizzate
+   META         azioni    730 giorni con dati orari, 8 rotture analizzate
+   WMT          azioni    730 giorni con dati orari, 10 rotture analizzate
+   JNJ          azioni    730 giorni con dati orari, 11 rotture analizzate
+   USDCHF       valute    819 giorni con dati orari, 4 rotture analizzate
+   NZDUSD       valute    819 giorni con dati orari, 6 rotture analizzate
+   USDCAD       valute    819 giorni con dati orari, 10 rotture analizzate
 
-=== 4 ORE (dentro: 15 min): 859 segnali in scoperta, 2241 in conferma (prova fino al 2025-02-28) ===
-   scoperta : ritest gia' dentro la candela nel 59 % dei casi | entrando subito: CON ritest +0,276 R (505), SENZA ritest +0,162 R (354); limite eseguito sui SENZA: 69 %
-   conferma : ritest gia' dentro la candela nel 57 % dei casi | entrando subito: CON ritest -0,061 R (1276), SENZA ritest +0,389 R (965); limite eseguito sui SENZA: 72 %
-   R PER SEGNALE                                 scoperta  conferma
-   A subito sempre (oggi)                          +0,229    +0,133
-   B solo con ritest dentro, subito                +0,162    -0,035
-   C solo senza ritest dentro, subito              +0,067    +0,167
-   D con ritest: subito / senza: aspetta           +0,206    -0,005
-   E con ritest: aspetta / senza: subito           +0,029    +0,109
+296 rotture con dati orari. R netti con costi e finanziamento.
 
-Lettura: la variante conviene se il suo R per segnale supera A sia in scoperta sia in conferma.
+             rott.  % rit.    R CON  R SENZA        A        B        C        D
+                           (subito) (subito)             ---- R per segnale ----
+   TUTTI       296     32%   -0,396   +0,385   +0,131   -0,128   +0,260   +0,134
+   materie      60     37%   -0,779   +1,963   +0,957   -0,286   +1,243   +1,604
+   indici       82     46%   -0,347   -0,074   -0,200   -0,161   -0,040   -0,253
+   azioni      106      0%   +0,000   +0,116   +0,116   +0,000   +0,116   -0,228
+   valute       48     75%   -0,213   -0,559   -0,300   -0,160   -0,140   -0,245
+
+=== VERDETTO: B -0,128 contro A +0,131 (serve B > A); CON -0,396 contro SENZA +0,385 (serve +0,20); classi con CON > SENZA: 1 su 4 (serve >= 3) -> NON CONFERMATA ===
 
