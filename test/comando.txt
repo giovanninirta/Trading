@@ -1,2 +1,2 @@
 # Una riga per test: nome dello script nella cartella test + eventuali parametri.
-verifica_gruppo_c_rev1.py
+analisi_ritest_intracandela_rev1.py
