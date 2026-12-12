@@ -65,7 +65,7 @@ def main():
                 liv = max(H[i - N:i]); e = C[i]; R = 2 * a
                 if 0.002 <= R / e <= 0.5:
                     j, px = U.esci(S, i, 1, e, R, trail=TRAIL)
-                    giorno = (S.T[i] + off) // 86400
+                    giorno = S.T[i] // 86400                  # le giornaliere sono gia' salvate con la data (UTC a mezzanotte)
                     dentro = ore.get(giorno)
                     if giorno >= primo and dentro and len(dentro) >= 3:
                         rotto, rd = False, False
