@@ -1,53 +1,33 @@
-### python genetico_candele_btc_rev1.py
+### python test_volatility_breakout_rev1.py
 
-BTC dal 2022-08-12 al 2026-12-08. L'algoritmo vede solo la prova fino al 2025-03-16. Validazione su SOL (tutto il periodo).
-16 geni, 2.1e+11 combinazioni.
+Dal 2022-07-13 al 2026-12-11; prova BTC fino al 2025-03-06. Rischio 1 % per operazione. Orari UTC.
+Spread usati: BTC 0,004 %, SOL 0,017 %,
 
-   seme 1 generazione  1: miglior voto -4.96
-   seme 1 generazione  8: miglior voto -2.40
-   seme 1 generazione 15: miglior voto -1.20
-   seme 1 generazione 22: miglior voto -1.20
-   seme 1 generazione 29: miglior voto -0.78
-   seme 1 generazione 35: miglior voto -0.62
-   seme 1: 2h | SHORT | coda sup >= 0,5 corpi e >= 1,0 ATR | corpo <= 1,0 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 2,5 R | tempo 8 candele   [1952 combinazioni, 0 min]
+=== PARTE 1: parametri di default dell'EA ===
+                         op/a  vinte   lordo   netto  -top10    annuo   calo
+   BTC prova               49    20%  -0,028  -0,536  -0,953   -24,0%   -54%
+   BTC verifica            51    30%  +0,075  -0,491  -0,865   -22,6%   -42%
+   BTC tutto               50    24%  +0,014  -0,518  -0,774   -23,4%   -71%
+      anno per anno 2022 2023 2024 2025 2026:  -16,9%  -20,3%  -17,1%  -35,0%  -13,8%
+   SOL tutto               33    35%  +0,256  -0,030  -0,412    -1,5%   -24%
+      anno per anno 2022 2023 2024 2025 2026:   +3,2%  -12,3%   +5,8%   -6,2%   +3,9%
 
-   seme 2 generazione  1: miglior voto -4.69
-   seme 2 generazione  8: miglior voto -2.14
-   seme 2 generazione 15: miglior voto -0.68
-   seme 2 generazione 22: miglior voto +0.69
-   seme 2 generazione 29: miglior voto +1.22
-   seme 2 generazione 35: miglior voto +1.36
-   seme 2: 24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele   [3909 combinazioni, 0 min]
+=== PARTE 2: algoritmo genetico sugli input dell'EA, solo sulla prova di BTC ===
+   seme 1 generazione  1: miglior voto -5.06
+   seme 1 generazione  7: miglior voto -2.67
+   seme 1 generazione 13: miglior voto -0.67
+   seme 1 generazione 19: miglior voto -0.48
+   seme 1 generazione 25: miglior voto -0.01
+   seme 1 generazione 30: miglior voto +0.08
+   seme 1: 60 min | ATR 28/200 < 1,5 | Donchian 15 | ADX 28 > 12,5 | SL 3,0 ATR | BE 2,0 ATR | Chandelier 25 x 3,75 | ingressi 0-8 UTC | chiusura ore 19   [1377 combinazioni, 0 min]
 
-   seme 3 generazione  1: miglior voto -2.99
-   seme 3 generazione  8: miglior voto -2.71
-   seme 3 generazione 15: miglior voto -2.48
-   seme 3 generazione 22: miglior voto -1.87
-   seme 3 generazione 29: miglior voto -1.01
-   seme 3 generazione 35: miglior voto -1.01
-   seme 3: 2h | SHORT | coda sup >= 1,5 corpi e >= 1,0 ATR | corpo <= 1,6 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele   [5887 combinazioni, 1 min]
-
-=== LE MIGLIORI ===
-           voto |  BTC prova: op/a netto annuo calo  |  BTC verifica: op/a netto annuo calo  |  SOL tutto: op/a lordo netto -top10 annuo calo  
-   #1    +1,36 |    15  +1,139   +13,8%    -2%     |    14  +0,124    +1,3%    -4%        |    13  -0,088  -0,146  -0,824    -1,5%   -13%
-      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
-   #2    +1,36 |    15  +1,139   +13,8%    -2%     |    14  +0,124    +1,3%    -4%        |    13  -0,088  -0,146  -0,824    -1,5%   -13%
-      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,4 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
-   #3    +1,36 |    15  +1,139   +13,8%    -2%     |    14  +0,124    +1,3%    -4%        |    13  -0,088  -0,146  -0,824    -1,5%   -13%
-      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | rosso | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
-   #4    +1,22 |    19  +0,929   +13,8%    -2%     |    19  +0,009    +0,0%    -5%        |    20  +0,124  +0,069  -0,333    +0,9%   -11%
-      24h | LONG | coda inf >= 1,5 corpi e >= 0,5 ATR | corpo <= 1,8 ATR | qualsiasi | altra coda libera | ATR 20 | trend nessuno | estremo no | stop +0,3 ATR | pari 2,0 R | trail 1,0 R | tempo 16 candele
-   #5    -0,62 |    50  +0,170    +6,4%    -4%     |    44  -0,140    -4,6%   -10%        |    34  -0,019  -0,103  -0,262    -2,7%   -16%
-      2h | SHORT | coda sup >= 0,5 corpi e >= 1,0 ATR | corpo <= 1,0 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 2,5 R | tempo 8 candele
-   #6    -0,62 |    50  +0,170    +6,4%    -4%     |    44  -0,146    -4,8%   -10%        |    34  -0,019  -0,103  -0,262    -2,7%   -16%
-      2h | SHORT | coda sup >= 0,5 corpi e >= 1,0 ATR | corpo <= 1,0 ATR | qualsiasi | altra coda <= 1,0 x | ATR 10 | trend nessuno | estremo 10 | stop +0,5 ATR | pari 2,0 R | trail 3,0 R | tempo 8 candele
-
-   controllo a caso su SOL (#1, 30 estrazioni): 13 op/a, netto -0,021 R, annuo -0,2 %, calo -8 %
-
-   anno per anno (#1)      2022    2023    2024    2025    2026
-   BTC                      +0,0%  +22,8%  +14,6%   +3,3%   -1,6%
-   SOL                      -0,6%   +1,7%   -7,0%   -3,6%   +3,5%
-
-=== VERDETTO #1: SOL netto -0,146 R (> +0,05), senza 10 -0,824 (> 0), annuo -1,5 % (> 0), calo -13 % (>= -20), caso -0,021 (serve +0,05 in piu'); BTC verifica netto +0,124 (> 0) -> BOCCIATA ===
-Tempo totale 1 minuti.
+   seme 2 generazione  1: miglior voto -4.21
+Traceback (most recent call last):
+  File "/home/runner/work/Trading/Trading/test/dati/../test_volatility_breakout_rev1.py", line 255, in <module>
+    main()
+  File "/home/runner/work/Trading/Trading/test/dati/../test_volatility_breakout_rev1.py", line 230, in main
+    j = vals.index(f[k])
+        ^^^^^^^^^^^^^^^^
+ValueError: 22.0 is not in list
+(terminato con errore)
 
