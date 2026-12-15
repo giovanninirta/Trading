@@ -3,18 +3,18 @@
  "posizioni": [],
  "ordini": [],
  "scaduti": 0,
- "ultima_candela": 1797206400,
+ "ultima_candela": 1797278400,
  "chiuse": 0,
  "vinte": 0,
  "somma_r": 0.0,
  "segnali": 0,
  "ultimo_segnale": null,
  "btc_ultima": {
-  "t": 1797206400,
-  "z": -0.2543878442133778,
-  "pct": -0.0048562058526741,
-  "atr": 907.2720958960815,
-  "prezzo": 47337.0
+  "t": 1797278400,
+  "z": -1.246828956382135,
+  "pct": -0.02279287562274157,
+  "atr": 927.6139924786881,
+  "prezzo": 45703.0
  },
  "avvio": 1795726854
 }
