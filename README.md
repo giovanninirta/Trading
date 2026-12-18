@@ -7,16 +7,16 @@ Tutti i bot sono **simulati**: seguono i prezzi veri di Kraken e registrano cosa
 <!-- RIEPILOGO -->
 ## 📡 Situazione adesso
 
-BTC **45.566 $** · aggiornato alle **19:52 UTC** del 18/12/2026 (ogni 15 minuti) · ATR 4 h di BTC 1.131 $
+BTC **45.710 $** · aggiornato alle **23:34 UTC** del 18/12/2026 (ogni 15 minuti) · ATR 4 h di BTC 1.117 $
 
 ### Quanto manca al prossimo segnale
 Il segnale conta solo **alla chiusura della candela**: guarda il movimento della candela in corso rispetto alla chiusura precedente.
 
 | Segnale (bot) | Candela in corso | Movimento adesso | Serve alla chiusura | Manca | Chiude |
 |---|---|--:|---|--:|---|
-| **Long, BTC oltre 2 ATR** (Cecchino, Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 16:00 | **+0,2 ATR** (+0,51 %) | oltre +2,0 ATR → BTC sopra **47.596 $** | **+1,8 ATR** = +2.031 $ (+4,46 %) | 20:00 UTC (tra 7 min) |
-| **Long, BTC oltre +1,25 %** (Segugio) | 4 h dalle 16:00 | **+0,51 %** | oltre +1,25 % → BTC sopra **45.902 $** | **+0,74 %** = +336 $ | 20:00 UTC (tra 7 min) |
-| **Short, BTC sotto −1,5 %** (Segugio Short, Cecchino + Short) | 8 h dalle 16:00 | **+0,51 %** | sotto −1,5 % → BTC sotto **44.655 $** e BTC sotto 65.602 $ (media 160 × 1,05): ✅ sì | **−2,00 %** = −911 $ | 00:00 UTC (tra 4 h 07 min) |
+| **Long, BTC oltre 2 ATR** (Cecchino, Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 20:00 | **−0,0 ATR** (−0,07 %) | oltre +2,0 ATR → BTC sopra **47.978 $** | **+2,0 ATR** = +2.268 $ (+4,96 %) | 00:00 UTC (tra 25 min) |
+| **Long, BTC oltre +1,25 %** (Segugio) | 4 h dalle 20:00 | **−0,07 %** | oltre +1,25 % → BTC sopra **46.315 $** | **+1,32 %** = +605 $ | 00:00 UTC (tra 25 min) |
+| **Short, BTC sotto −1,5 %** (Segugio Short, Cecchino + Short) | 8 h dalle 16:00 | **+0,83 %** | sotto −1,5 % → BTC sotto **44.655 $** e BTC sotto 65.602 $ (media 160 × 1,05): ✅ sì | **−2,31 %** = −1.055 $ | 00:00 UTC (tra 25 min) |
 
 ### Bot
 
