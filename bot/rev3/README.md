@@ -4,40 +4,40 @@ Nessun ordine reale: il bot segue i prezzi veri di Kraken e registra cosa avrebb
 
 ## Conto simulato: 2.000,00 EUR  ▲ +0,0 %
 
-Partenza 2.000,00 EUR il 2026-11-22 · Investito 0 % · Operazioni chiuse 0 (0 in guadagno) · Ingressi bloccati dal filtro 1 · Dati al 2026-12-16
+Partenza 2.000,00 EUR il 2026-11-22 · Investito 0 % · Operazioni chiuse 0 (0 in guadagno) · Ingressi bloccati dal filtro 1 · Dati al 2026-12-17
 
 | | Moneta | Stato | Prezzo EUR | Prossima mossa | Distanza | Risultato |
 |---|---|---|---|---|---|---|
-| ⚪ | TRX | Fuori | 0,2622 | Entra sopra 0,3215 | ▲ +22,6 % | |
-| ⚪ | ALGO | Fuori | 0,0907 | Entra sopra 0,1215 | ▲ +34,0 % | |
-| ⚪ | LTC | Fuori | 37,75 | Entra sopra 53,06 | ▲ +40,6 % | |
-| ⚪ | XLM | Fuori | 0,1064 | Entra sopra 0,1547 | ▲ +45,4 % | |
-| ⚪ | AVAX | Fuori | 5,31 | Entra sopra 8,08 | ▲ +52,1 % | |
-| ⚪ | AAVE | Fuori | 80,73 | Entra sopra 128,81 | ▲ +59,6 % | |
-| ⚪ | BCH | Fuori | 164,63 | Entra sopra 265,80 | ▲ +61,5 % | |
-| ⚪ | LINK | Fuori | 6,51 | Entra sopra 10,57 | ▲ +62,3 % | |
-| ⚪ | MANA | Fuori | 0,0440 | Entra sopra 0,0721 | ▲ +64,0 % | |
-| ⚪ | ARB | Fuori | 0,0944 | Entra sopra 0,1554 | ▲ +64,6 % | |
-| ⚪ | ETC | Fuori | 4,16 | Entra sopra 6,89 | ▲ +65,6 % | |
-| ⚪ | ADA | Fuori | 0,1128 | Entra sopra 0,1881 | ▲ +66,7 % | |
-| ⚪ | INJ | Fuori | 4,44 | Entra sopra 7,45 | ▲ +67,7 % | |
-| ⚪ | XTZ | Fuori | 0,1606 | Entra sopra 0,2713 | ▲ +68,9 % | |
-| ⚪ | ETH | Fuori | 1.273 | Entra sopra 2.157 | ▲ +69,4 % | |
-| ⚪ | DOGE | Fuori | 0,0413 | Entra sopra 0,0715 | ▲ +73,2 % | |
-| ⚪ | XRP | Fuori | 0,6869 | Entra sopra 1,20 | ▲ +74,0 % | |
-| ⚪ | ATOM | Fuori | 0,8705 | Entra sopra 1,52 | ▲ +74,9 % | |
-| ⚪ | BTC | Fuori | 41.225 | Entra sopra 72.872 | ▲ +76,8 % | |
-| ⚪ | OP | Fuori | 0,0595 | Entra sopra 0,1068 | ▲ +79,6 % | |
-| ⚪ | SAND | Fuori | 0,0251 | Entra sopra 0,0452 | ▲ +79,7 % | |
-| ⚪ | SOL | Fuori | 50,75 | Entra sopra 91,79 | ▲ +80,9 % | |
-| ⚪ | AXS | Fuori | 0,4711 | Entra sopra 0,8680 | ▲ +84,2 % | |
-| ⚪ | UNI | Fuori | 3,60 | Entra sopra 6,78 | ▲ +88,3 % | |
-| ⚪ | DOT | Fuori | 0,4992 | Entra sopra 0,9691 | ▲ +94,1 % | |
-| ⚪ | NEAR | Fuori | 2,12 | Entra sopra 4,24 | ▲ +100,6 % | |
-| ⚪ | COMP | Fuori | 9,85 | Entra sopra 21,44 | ▲ +117,7 % | |
-| ⚪ | FIL | Fuori | 0,3705 | Entra sopra 0,8560 | ▲ +131,0 % | |
-| ⚪ | APE | Fuori | 0,0447 | Entra sopra 0,1169 | ▲ +161,8 % | |
-| ⚪ | CRV | Fuori | 0,1139 | Entra sopra 0,3176 | ▲ +178,9 % | |
+| ⚪ | TRX | Fuori | 0,2594 | Entra sopra 0,3215 | ▲ +23,9 % | |
+| ⚪ | ALGO | Fuori | 0,0951 | Entra sopra 0,1215 | ▲ +27,7 % | |
+| ⚪ | LTC | Fuori | 38,24 | Entra sopra 53,06 | ▲ +38,8 % | |
+| ⚪ | XLM | Fuori | 0,1106 | Entra sopra 0,1543 | ▲ +39,5 % | |
+| ⚪ | AAVE | Fuori | 85,29 | Entra sopra 123,31 | ▲ +44,6 % | |
+| ⚪ | AVAX | Fuori | 5,50 | Entra sopra 8,07 | ▲ +46,7 % | |
+| ⚪ | LINK | Fuori | 6,94 | Entra sopra 10,57 | ▲ +52,4 % | |
+| ⚪ | MANA | Fuori | 0,0462 | Entra sopra 0,0721 | ▲ +56,1 % | |
+| ⚪ | ADA | Fuori | 0,1184 | Entra sopra 0,1857 | ▲ +56,8 % | |
+| ⚪ | ETC | Fuori | 4,36 | Entra sopra 6,86 | ▲ +57,5 % | |
+| ⚪ | XTZ | Fuori | 0,1668 | Entra sopra 0,2633 | ▲ +57,9 % | |
+| ⚪ | BCH | Fuori | 166,68 | Entra sopra 265,80 | ▲ +59,5 % | |
+| ⚪ | ARB | Fuori | 0,0971 | Entra sopra 0,1554 | ▲ +60,0 % | |
+| ⚪ | ETH | Fuori | 1.338 | Entra sopra 2.157 | ▲ +61,2 % | |
+| ⚪ | SAND | Fuori | 0,0262 | Entra sopra 0,0441 | ▲ +68,2 % | |
+| ⚪ | DOGE | Fuori | 0,0424 | Entra sopra 0,0715 | ▲ +68,5 % | |
+| ⚪ | XRP | Fuori | 0,7094 | Entra sopra 1,20 | ▲ +68,5 % | |
+| ⚪ | INJ | Fuori | 4,42 | Entra sopra 7,45 | ▲ +68,6 % | |
+| ⚪ | ATOM | Fuori | 0,8683 | Entra sopra 1,48 | ▲ +69,9 % | |
+| ⚪ | BTC | Fuori | 41.749 | Entra sopra 72.872 | ▲ +74,5 % | |
+| ⚪ | SOL | Fuori | 52,18 | Entra sopra 91,79 | ▲ +75,9 % | |
+| ⚪ | DOT | Fuori | 0,5311 | Entra sopra 0,9361 | ▲ +76,3 % | |
+| ⚪ | AXS | Fuori | 0,4903 | Entra sopra 0,8670 | ▲ +76,8 % | |
+| ⚪ | OP | Fuori | 0,0599 | Entra sopra 0,1068 | ▲ +78,4 % | |
+| ⚪ | UNI | Fuori | 3,70 | Entra sopra 6,78 | ▲ +83,1 % | |
+| ⚪ | NEAR | Fuori | 2,08 | Entra sopra 4,24 | ▲ +104,5 % | |
+| ⚪ | FIL | Fuori | 0,4018 | Entra sopra 0,8370 | ▲ +108,3 % | |
+| ⚪ | COMP | Fuori | 9,84 | Entra sopra 21,27 | ▲ +116,2 % | |
+| ⚪ | APE | Fuori | 0,0483 | Entra sopra 0,1150 | ▲ +137,8 % | |
+| ⚪ | CRV | Fuori | 0,1219 | Entra sopra 0,3145 | ▲ +158,0 % | |
 
 Distanza: di quanto deve muoversi il prezzo perche' il bot agisca alla prossima chiusura giornaliera.
 
