@@ -95,6 +95,7 @@ Cecchino e Segugio sono partiti il 24/11/2026 (Cecchino 29, Segugio Short e Cecc
 
 ## Come si lavora
 - I test si possono lanciare anche da un ramo di lavoro con `workflow_dispatch` di `test.yml` sul ramo (il risultato viene salvato sul ramo).
+- **Avvio dei bot BTC guida:** l'avvio programmato di GitHub era irregolare (ogni 3-8 ore). Dal 23/12/2026 un cronjob su cron-job.org ("Bot BTC guida", ogni 10 minuti) avvia `bot_btc_guida.yml` via API (workflow_dispatch, ramo main) con un token GitHub fine-grained (solo Actions: lettura e scrittura su Trading). **Il token scade il 22/12/2027**: rigenerarlo prima e aggiornarlo su cron-job.org (con la versione API, `2022-11-28` ritirata a marzo 2028). L'avvio programmato di GitHub resta come riserva.
 - La sandbox di Claude non raggiunge Kraken: **i test girano su GitHub**. Si scrive il nome dello script in `test/comando.txt` e si fa push; il risultato arriva in `test/risultati/ultimo.txt` (workflow `test.yml`, dati in cache in `test/dati`).
 - Metodo: **prova** = primo 60 % dei dati, **verifica** = ultimo 40 %; si sceglie guardando solo la prova.
 - Costi modellati: perpetui 0,07 % per ordine + funding 0,01 %/8h + spread reale (`SPREAD.json`) + ritardo; spot 0,25-0,40 % per ordine.
