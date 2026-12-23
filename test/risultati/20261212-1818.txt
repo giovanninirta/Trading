@@ -1,0 +1,24 @@
+### python analisi_ritest_intracandela_rev1.py
+
+=== GIORNALIERO (dentro: 1 ora): 127 segnali in scoperta, 278 in conferma (prova fino al 2025-02-27) ===
+   scoperta : ritest gia' dentro la candela nel 72 % dei casi | entrando subito: CON ritest +1,441 R (92), SENZA ritest -0,209 R (35); limite eseguito sui SENZA: 74 %
+   conferma : ritest gia' dentro la candela nel 77 % dei casi | entrando subito: CON ritest +0,139 R (214), SENZA ritest -0,207 R (64); limite eseguito sui SENZA: 72 %
+   R PER SEGNALE                                 scoperta  conferma
+   A subito sempre (oggi)                          +0,986    +0,060
+   B solo con ritest dentro, subito                +1,044    +0,107
+   C solo senza ritest dentro, subito              -0,058    -0,048
+   D con ritest: subito / senza: aspetta           +0,918    +0,123
+   E con ritest: aspetta / senza: subito           +1,325    -0,250
+
+=== 4 ORE (dentro: 15 min): 859 segnali in scoperta, 2241 in conferma (prova fino al 2025-02-28) ===
+   scoperta : ritest gia' dentro la candela nel 59 % dei casi | entrando subito: CON ritest +0,276 R (505), SENZA ritest +0,162 R (354); limite eseguito sui SENZA: 69 %
+   conferma : ritest gia' dentro la candela nel 57 % dei casi | entrando subito: CON ritest -0,061 R (1276), SENZA ritest +0,389 R (965); limite eseguito sui SENZA: 72 %
+   R PER SEGNALE                                 scoperta  conferma
+   A subito sempre (oggi)                          +0,229    +0,133
+   B solo con ritest dentro, subito                +0,162    -0,035
+   C solo senza ritest dentro, subito              +0,067    +0,167
+   D con ritest: subito / senza: aspetta           +0,206    -0,005
+   E con ritest: aspetta / senza: subito           +0,029    +0,109
+
+Lettura: la variante conviene se il suo R per segnale supera A sia in scoperta sia in conferma.
+

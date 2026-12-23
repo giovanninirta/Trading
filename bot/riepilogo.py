@@ -16,8 +16,7 @@ import bot_btc_guida_rev8 as B
 
 README = "README.md"
 INIZIO, FINE = "<!-- RIEPILOGO -->", "<!-- /RIEPILOGO -->"
-BOT = [("rev6", "🎯 Cecchino"), ("rev7", "🐕 Segugio"), ("rev8", "🎯 Cecchino 29"), ("rev11", "🎯 Cecchino 29 Stop"),
-       ("rev9", "🐕 Segugio Short"), ("rev10", "🎯 Cecchino + Short")]
+BOT = [("rev8", "🎯 Cecchino 29"), ("rev11", "🎯 Cecchino 29 Stop"), ("rev10", "🎯 Cecchino + Short")]
 H4, H8 = 4 * 3600, 8 * 3600
 
 def num(x, d=0): return f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -38,22 +37,18 @@ def main():
     z_ora = (btc - c4) / a4; pct4 = btc / c4 - 1
     serve_atr = c4 + 2.0 * a4; serve_pct = c4 * 1.0125
     # ---- candela 8h in corso (segnali short) ----
-    s9 = json.load(open("bot/rev9/stato.json")) if os.path.exists("bot/rev9/stato.json") else {}
+    s9 = json.load(open("bot/rev10/stato.json")) if os.path.exists("bot/rev10/stato.json") else {}
     sh = (s9.get("btc_ultima") or {}).get("short") or {}
     righe_seg = []
-    righe_seg.append(f"| **Long, BTC oltre 2 ATR** (Cecchino, Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle {hm(inizio4)} | "
+    righe_seg.append(f"| **Long, BTC oltre 2 ATR** (Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle {hm(inizio4)} | "
                      f"**{segno(z_ora, 1)} ATR** ({segno(pct4 * 100)} %) | oltre +2,0 ATR → BTC sopra **{num(serve_atr)} $** | "
                      f"{'✅ ci siamo' if btc >= serve_atr else f'**{segno((serve_atr - btc) / a4, 1)} ATR** = {segno(serve_atr - btc, 0)} $ ({segno((serve_atr / btc - 1) * 100)} %)'} | "
-                     f"{hm(fine4)} UTC (tra {durata(fine4 - ora)}) |")
-    righe_seg.append(f"| **Long, BTC oltre +1,25 %** (Segugio) | 4 h dalle {hm(inizio4)} | **{segno(pct4 * 100)} %** | "
-                     f"oltre +1,25 % → BTC sopra **{num(serve_pct)} $** | "
-                     f"{'✅ ci siamo' if btc >= serve_pct else f'**{segno((serve_pct / btc - 1) * 100)} %** = {segno(serve_pct - btc, 0)} $'} | "
                      f"{hm(fine4)} UTC (tra {durata(fine4 - ora)}) |")
     if sh.get("prezzo"):
         c8 = sh["prezzo"]; inizio8 = sh["t"] + H8; fine8 = inizio8 + H8; pct8 = btc / c8 - 1; serve8 = c8 * 0.985
         sma = sh.get("sma"); filtro = sma * 1.05 if sma else None
         cond = (f"e BTC sotto {num(filtro)} $ (media 160 × 1,05): {'✅ sì' if btc < filtro else '❌ no'}") if filtro else ""
-        righe_seg.append(f"| **Short, BTC sotto −1,5 %** (Segugio Short, Cecchino + Short) | 8 h dalle {hm(inizio8)} | **{segno(pct8 * 100)} %** | "
+        righe_seg.append(f"| **Short, BTC sotto −1,5 %** (Cecchino + Short) | 8 h dalle {hm(inizio8)} | **{segno(pct8 * 100)} %** | "
                          f"sotto −1,5 % → BTC sotto **{num(serve8)} $** {cond} | "
                          f"{'✅ ci siamo' if btc <= serve8 else f'**{segno((serve8 / btc - 1) * 100)} %** = {segno(serve8 - btc, 0)} $'} | "
                          f"{hm(fine8)} UTC (tra {durata(fine8 - ora)}) |")
@@ -80,7 +75,7 @@ def main():
                          f"**{s.get('chiuse', 0)}** | {vinte} | {r_medio} | {len(s.get('posizioni', []))} | {ordini} | {segnali} |")
     L = [INIZIO, f"## 📡 Situazione adesso", "",
          f"BTC **{num(btc)} $** · aggiornato alle **{hm(ora)} UTC** del {datetime.fromtimestamp(ora, timezone.utc).strftime('%d/%m/%Y')} "
-         f"(ogni 15 minuti) · ATR 4 h di BTC {num(a4)} $", "",
+         f"(ogni 10 minuti) · ATR 4 h di BTC {num(a4)} $", "",
          "### Quanto manca al prossimo segnale",
          "Il segnale conta solo **alla chiusura della candela**: guarda il movimento della candela in corso rispetto alla chiusura precedente.", "",
          "| Segnale (bot) | Candela in corso | Movimento adesso | Serve alla chiusura | Manca | Chiude |", "|---|---|--:|---|--:|---|"]

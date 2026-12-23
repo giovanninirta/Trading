@@ -1,0 +1,39 @@
+### python replay_bot_dal_vivo_rev1.py
+
+Scarico i dati freschi da Kraken (fino al 2026-12-10 23:32 UTC)...
+29 monete. Ultima candela 15 min comune: 2026-12-10 23:15 UTC.
+
+=== Cecchino (dal 2026-11-24 23:10 UTC): 0 operazioni. capitale 2.000,00 $ (+0,0 %). calo massimo 0,0 % ===
+
+=== Segugio (dal 2026-11-24 23:10 UTC): 15 operazioni. capitale 1.983,53 $ (-0,8 %). calo massimo -4,0 % ===
+   2026-11-25 20:00 -> 2026-11-26 12:00  long  ADA   R netto +0,40
+   2026-11-25 20:00 -> 2026-11-26 12:00  long  DOGE  R netto +0,63
+   2026-11-25 20:00 -> 2026-11-26 12:00  long  DOT   R netto +0,58
+   2026-11-25 20:00 -> 2026-11-26 12:00  long  LINK  R netto +0,54
+   2026-11-25 20:00 -> 2026-11-26 12:00  long  LTC   R netto +0,90
+   2026-11-29 16:00 -> 2026-11-29 21:45  long  DOGE  R netto -1,12
+   2026-12-01 00:00 -> 2026-12-01 16:00  long  DOT   R netto +1,11
+   2026-12-01 00:00 -> 2026-12-01 14:45  long  NEAR  R netto +0,55
+   2026-12-01 00:00 -> 2026-12-01 16:00  long  UNI   R netto +0,87
+   2026-12-03 16:00 -> 2026-12-03 18:15  long  DOT   R netto -1,08
+   2026-12-03 16:00 -> 2026-12-03 19:45  long  ETH   R netto -1,07
+   2026-12-03 16:00 -> 2026-12-03 18:15  long  LINK  R netto -1,08
+   2026-12-03 16:00 -> 2026-12-03 18:15  long  NEAR  R netto -1,06
+   2026-12-03 16:00 -> 2026-12-04 02:45  long  SOL   R netto -0,07
+   2026-12-09 16:00 -> 2026-12-09 19:15  long  ETH   R netto -1,07
+
+=== Cecchino 29 (dal 2026-11-25 19:45 UTC): 0 operazioni. capitale 2.000,00 $ (+0,0 %). calo massimo 0,0 % ===
+
+=== Segugio Short (dal 2026-11-26 16:58 UTC): 3 operazioni. capitale 1.991,42 $ (-0,4 %). calo massimo -0,7 % ===
+   2026-12-05 00:00 -> 2026-12-05 08:00  short ARB   R netto +0,41
+   2026-12-05 00:00 -> 2026-12-05 08:00  short OP    R netto -0,49
+   2026-12-05 00:00 -> 2026-12-05 08:00  short UNI   R netto -0,49
+
+=== Cecchino + Short (dal 2026-11-26 16:58 UTC): 3 operazioni. capitale 1.991,42 $ (-0,4 %). calo massimo -0,7 % ===
+   2026-12-05 00:00 -> 2026-12-05 08:00  short ARB   R netto +0,41
+   2026-12-05 00:00 -> 2026-12-05 08:00  short OP    R netto -0,49
+   2026-12-05 00:00 -> 2026-12-05 08:00  short UNI   R netto -0,49
+
+Nota: R netto = risultato in multipli del rischio (0,75 % del capitale); -1 = stop iniziale pieno.
+Le operazioni sono quelle che il portafoglio prende (max posizioni, leva 3, una per moneta).
+

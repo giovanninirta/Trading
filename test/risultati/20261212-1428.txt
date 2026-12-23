@@ -1,0 +1,42 @@
+### python analisi_ritest_universale_rev1.py
+
+Carico i dati giornalieri...
+
+2563 segnali. R netti con costi e finanziamento.
+
+=== LONG E SHORT ===
+   variante                          |                          SCOPERTA                          |                          CONFERMA                         
+                                     |  eseg. R ritest  R sub.  R persi R/segn. rit. R/segn. sub. |  eseg. R ritest  R sub.  R persi R/segn. rit. R/segn. sub.
+   attesa 5 g | toll 0,0 ATR | stop 2 ATR|    68%    +0,13   -0,03    +1,14       +0,091       +0,348 |    66%    -0,01   -0,22    +0,87       -0,004       +0,144
+   attesa 5 g | toll 0,0 ATR | stop livello|    66%    +0,34   +0,02    +0,98       +0,220       +0,348 |    65%    +0,04   -0,21    +0,80       +0,029       +0,144
+   attesa 5 g | toll 0,25 ATR | stop 2 ATR|    79%    +0,22   +0,19    +0,95       +0,173       +0,348 |    76%    +0,06   -0,08    +0,88       +0,046       +0,144
+   attesa 5 g | toll 0,25 ATR | stop livello|    77%    +0,46   +0,22    +0,79       +0,357       +0,348 |    75%    +0,13   -0,07    +0,80       +0,097       +0,144
+   attesa 10 g | toll 0,0 ATR | stop 2 ATR|    75%    +0,07   -0,08    +1,62       +0,049       +0,348 |    75%    -0,04   -0,25    +1,31       -0,028       +0,144
+   attesa 10 g | toll 0,0 ATR | stop livello|    73%    +0,26   -0,04    +1,38       +0,186       +0,348 |    73%    +0,02   -0,23    +1,15       +0,014       +0,144
+   attesa 10 g | toll 0,25 ATR | stop 2 ATR|    84%    +0,20   +0,15    +1,37       +0,167       +0,348 |    83%    +0,03   -0,11    +1,37       +0,023       +0,144
+   attesa 10 g | toll 0,25 ATR | stop livello|    82%    +0,44   +0,18    +1,12       +0,365       +0,348 |    81%    +0,09   -0,10    +1,20       +0,074       +0,144
+   attesa 20 g | toll 0,0 ATR | stop 2 ATR|    80%    +0,06   -0,11    +2,12       +0,048       +0,348 |    81%    -0,01   -0,25    +1,78       -0,006       +0,144
+   attesa 20 g | toll 0,0 ATR | stop livello|    77%    +0,23   -0,07    +1,77       +0,174       +0,348 |    79%    +0,09   -0,23    +1,52       +0,068       +0,144
+   attesa 20 g | toll 0,25 ATR | stop 2 ATR|    87%    +0,19   +0,13    +1,81       +0,162       +0,348 |    87%    +0,06   -0,11    +1,83       +0,051       +0,144
+   attesa 20 g | toll 0,25 ATR | stop livello|    86%    +0,40   +0,16    +1,43       +0,346       +0,348 |    85%    +0,15   -0,10    +1,56       +0,126       +0,144
+
+=== SOLO LONG ===
+   variante                          |                          SCOPERTA                          |                          CONFERMA                         
+                                     |  eseg. R ritest  R sub.  R persi R/segn. rit. R/segn. sub. |  eseg. R ritest  R sub.  R persi R/segn. rit. R/segn. sub.
+   attesa 5 g | toll 0,0 ATR | stop 2 ATR|    67%    +0,36   +0,23    +1,69       +0,241       +0,716 |    65%    +0,27   +0,02    +1,09       +0,178       +0,394
+   attesa 5 g | toll 0,0 ATR | stop livello|    64%    +0,46   +0,30    +1,47       +0,294       +0,716 |    63%    +0,45   +0,04    +1,01       +0,287       +0,394
+   attesa 5 g | toll 0,25 ATR | stop 2 ATR|    79%    +0,48   +0,53    +1,40       +0,379       +0,716 |    75%    +0,38   +0,21    +0,95       +0,287       +0,394
+   attesa 5 g | toll 0,25 ATR | stop livello|    77%    +0,69   +0,59    +1,12       +0,528       +0,716 |    74%    +0,52   +0,22    +0,88       +0,381       +0,394
+   attesa 10 g | toll 0,0 ATR | stop 2 ATR|    74%    +0,27   +0,15    +2,36       +0,204       +0,716 |    72%    +0,24   -0,02    +1,43       +0,169       +0,394
+   attesa 10 g | toll 0,0 ATR | stop livello|    72%    +0,38   +0,21    +2,01       +0,271       +0,716 |    69%    +0,41   +0,01    +1,27       +0,282       +0,394
+   attesa 10 g | toll 0,25 ATR | stop 2 ATR|    84%    +0,45   +0,49    +1,87       +0,379       +0,716 |    80%    +0,33   +0,16    +1,36       +0,265       +0,394
+   attesa 10 g | toll 0,25 ATR | stop livello|    81%    +0,67   +0,54    +1,47       +0,547       +0,716 |    79%    +0,45   +0,18    +1,20       +0,357       +0,394
+   attesa 20 g | toll 0,0 ATR | stop 2 ATR|    78%    +0,30   +0,12    +2,88       +0,237       +0,716 |    78%    +0,28   -0,02    +1,90       +0,221       +0,394
+   attesa 20 g | toll 0,0 ATR | stop livello|    76%    +0,37   +0,18    +2,39       +0,282       +0,716 |    76%    +0,50   -0,00    +1,64       +0,383       +0,394
+   attesa 20 g | toll 0,25 ATR | stop 2 ATR|    86%    +0,45   +0,45    +2,39       +0,389       +0,716 |    85%    +0,36   +0,14    +1,85       +0,309       +0,394
+   attesa 20 g | toll 0,25 ATR | stop livello|    84%    +0,63   +0,51    +1,80       +0,533       +0,716 |    83%    +0,52   +0,16    +1,59       +0,430       +0,394
+
+Lettura: 'R/segn.' e' quanto rende in media ogni segnale (i ritest non eseguiti valgono 0). Il ritest conviene se
+'R/segn. rit.' supera 'R/segn. sub.' sia in scoperta sia in conferma. 'R persi' = cosa valevano, entrando subito,
+le rotture che non sono mai tornate sul livello.
+
