@@ -1,0 +1,82 @@
+### python ritest_intracandela_mercati_rev1.py
+
+Scarico i dati (giornalieri e orari)...
+   Oro         5524 giorni da da_yahoo, dal 2005-01-03
+   Oro          materie   731 giorni con dati orari, 8 rotture analizzate
+   Petrolio    5526 giorni da da_yahoo, dal 2005-01-03
+   Petrolio     materie   730 giorni con dati orari, 8 rotture analizzate
+   Argento     5525 giorni da da_yahoo, dal 2005-01-03
+   Argento      materie   731 giorni con dati orari, 11 rotture analizzate
+   Rame        5528 giorni da da_yahoo, dal 2005-01-03
+   Rame         materie   731 giorni con dati orari, 11 rotture analizzate
+   S&P500      5528 giorni da da_yahoo, dal 2005-01-03
+   S&P500       indici    730 giorni con dati orari, 12 rotture analizzate
+   DAX         5581 giorni da da_yahoo, dal 2005-01-03
+   DAX          indici    729 giorni con dati orari, 19 rotture analizzate
+   Nasdaq100   5528 giorni da da_yahoo, dal 2005-01-03
+   Nasdaq100    indici    730 giorni con dati orari, 11 rotture analizzate
+   Nikkei      5373 giorni da da_yahoo, dal 2005-01-04
+   Nikkei       indici    729 giorni con dati orari, 12 rotture analizzate
+   NVDA        5528 giorni da da_yahoo, dal 2005-01-03
+   NVDA         azioni    730 giorni con dati orari, 10 rotture analizzate
+   AAPL        5528 giorni da da_yahoo, dal 2005-01-03
+   AAPL         azioni    730 giorni con dati orari, 10 rotture analizzate
+   JPM         5528 giorni da da_yahoo, dal 2005-01-03
+   JPM          azioni    730 giorni con dati orari, 10 rotture analizzate
+   XOM         5528 giorni da da_yahoo, dal 2005-01-03
+   XOM          azioni    730 giorni con dati orari, 10 rotture analizzate
+   MSFT        5528 giorni da da_yahoo, dal 2005-01-03
+   MSFT         azioni    730 giorni con dati orari, 9 rotture analizzate
+   AMZN        5528 giorni da da_yahoo, dal 2005-01-03
+   AMZN         azioni    730 giorni con dati orari, 13 rotture analizzate
+   KO          5528 giorni da da_yahoo, dal 2005-01-03
+   KO           azioni    730 giorni con dati orari, 14 rotture analizzate
+   TSLA        4147 giorni da da_yahoo, dal 2010-06-29
+   TSLA         azioni    730 giorni con dati orari, 11 rotture analizzate
+   EURUSD      5700 giorni da da_yahoo, dal 2005-01-03
+   EURUSD       valute    819 giorni con dati orari, 7 rotture analizzate
+   USDJPY      5700 giorni da da_yahoo, dal 2005-01-03
+   USDJPY       valute    819 giorni con dati orari, 9 rotture analizzate
+   GBPUSD      5712 giorni da da_yahoo, dal 2005-01-03
+   GBPUSD       valute    819 giorni con dati orari, 7 rotture analizzate
+   AUDUSD      5360 giorni da da_yahoo, dal 2006-05-15
+   AUDUSD       valute    819 giorni con dati orari, 5 rotture analizzate
+   Platino     4963 giorni da da_yahoo, dal 2005-01-03
+   Platino      materie   730 giorni con dati orari, 10 rotture analizzate
+   GasNaturale  5529 giorni da da_yahoo, dal 2005-01-03
+   GasNaturale  materie   730 giorni con dati orari, 8 rotture analizzate
+   Grano       5530 giorni da da_yahoo, dal 2005-01-03
+   Grano        materie   724 giorni con dati orari, 7 rotture analizzate
+   CAC40       5620 giorni da da_yahoo, dal 2005-01-03
+   CAC40        indici    729 giorni con dati orari, 12 rotture analizzate
+   FTSE100     5551 giorni da da_yahoo, dal 2005-01-04
+   FTSE100      indici    729 giorni con dati orari, 12 rotture analizzate
+   HangSeng    5413 giorni da da_yahoo, dal 2005-01-03
+   HangSeng     indici    730 giorni con dati orari, 9 rotture analizzate
+   GOOGL       5528 giorni da da_yahoo, dal 2005-01-03
+   GOOGL        azioni    730 giorni con dati orari, 7 rotture analizzate
+   META        3670 giorni da da_yahoo, dal 2012-05-18
+   META         azioni    730 giorni con dati orari, 10 rotture analizzate
+   WMT         5528 giorni da da_yahoo, dal 2005-01-03
+   WMT          azioni    730 giorni con dati orari, 12 rotture analizzate
+   JNJ         5528 giorni da da_yahoo, dal 2005-01-03
+   JNJ          azioni    730 giorni con dati orari, 11 rotture analizzate
+   USDCHF      5713 giorni da da_yahoo, dal 2005-01-03
+   USDCHF       valute    819 giorni con dati orari, 4 rotture analizzate
+   NZDUSD      5712 giorni da da_yahoo, dal 2005-01-03
+   NZDUSD       valute    819 giorni con dati orari, 6 rotture analizzate
+   USDCAD      5715 giorni da da_yahoo, dal 2005-01-03
+   USDCAD       valute    819 giorni con dati orari, 10 rotture analizzate
+
+325 rotture con dati orari. R netti con costi e finanziamento.
+
+             rott.  % rit.    R CON  R SENZA        A        B        C        D
+                           (subito) (subito)             ---- R per segnale ----
+   TUTTI       325     57%   +0,260   +0,078   +0,182   +0,149   +0,033   +0,003
+   materie      63     65%   +1,451   +0,317   +1,055   +0,944   +0,111   +0,785
+   indici       87     57%   -0,297   -0,048   -0,191   -0,171   -0,021   -0,335
+   azioni      127     46%   +0,188   +0,181   +0,184   +0,087   +0,097   -0,064
+   valute       48     75%   -0,202   -0,559   -0,291   -0,151   -0,140   -0,236
+
+=== VERDETTO: B +0,149 contro A +0,182 (serve B > A); CON +0,260 contro SENZA +0,078 (serve +0,20); classi con CON > SENZA: 3 su 4 (serve >= 3) -> NON CONFERMATA ===
+
