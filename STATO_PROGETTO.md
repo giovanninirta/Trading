@@ -9,18 +9,14 @@ File da leggere all'inizio di ogni nuova chat: riassume cosa è stato provato, c
 - Risposte in italiano, concise e oneste. Ogni nuova versione di un file → numero di revisione incrementato.
 
 ## Cosa gira adesso (bot simulati)
+Dal 23/12/2026 restano attivi 3 bot (gli altri in `bot/archivio`: Rev 2, 3, 6, 7, 9):
 | Bot | Cartella | Regola | Frequenza |
 |---|---|---|---|
-| 🎯 **Cecchino** (Rev 6) | `bot/rev6` | BTC guida, scatto BTC oltre 2 ATR | ogni 15 min (`bot_btc_guida.yml`) |
-| 🐕 **Segugio** (Rev 7) | `bot/rev7` | BTC guida, scatto BTC oltre +1,25 % | ogni 15 min (`bot_btc_guida.yml`) |
-| 🎯 **Cecchino 29** (Rev 8) | `bot/rev8` | regola Cecchino, sceglie tra 29 monete (max 5 posizioni) | ogni 15 min (`bot_btc_guida.yml`) |
-| 🐕 **Segugio Short** (Rev 9) | `bot/rev9` | short dopo i crolli di BTC (8 h, < −1,5 %, BTC sotto media 160), genetico n. 1 | ogni 15 min (`bot_btc_guida.yml`) |
-| 🎯 **Cecchino + Short** (Rev 10) | `bot/rev10` | Cecchino 29 + Segugio Short nello stesso conto (5 long + 8 short, leva 3) | ogni 15 min (`bot_btc_guida.yml`) |
-| 🎯 **Cecchino 29 Stop** (Rev 11) | `bot/rev11` | come Cecchino 29 ma ingresso con ordine stop 0,1 ATR sopra la chiusura, valido 4 h; stop 1 ATR sotto il prezzo pagato | ogni 15 min (`bot_btc_guida.yml`) |
-| Trend Rev 2 | `bot/rev2` | Canale 55/20 giornaliero, 30 monete spot EUR | ogni giorno 00:20 UTC (`bot.yml`) |
-| Trend Rev 3 | `bot/rev3` | come Rev 2 + filtro forza vs BTC +10 % | ogni giorno 00:20 UTC (`bot.yml`) |
+| 🎯 **Cecchino 29** (Rev 8) | `bot/rev8` | BTC guida: scatto BTC oltre 2 ATR in 4 h, compra le 5 monete più forti su 29 | ogni 10 min (cron-job.org → `bot_btc_guida.yml`) |
+| 🎯 **Cecchino 29 Stop** (Rev 11) | `bot/rev11` | come Rev 8 ma ingresso con ordine stop 0,1 ATR sopra la chiusura, valido 4 h | ogni 10 min |
+| 🎯 **Cecchino + Short** (Rev 10) | `bot/rev10` | Rev 8 + short (8 h, BTC < −1,5 %, sotto media 160, salta le 2 più deboli) nello stesso conto | ogni 10 min |
 
-Cecchino e Segugio sono partiti il 24/11/2026 (Cecchino 29, Segugio Short e Cecchino + Short dal 26/11/2026); servono 3-4 mesi di dati dal vivo per un giudizio.
+Cecchino 29 è partito il 25/11/2026, Cecchino + Short il 26/11, Cecchino 29 Stop il 27/11; servono 3-4 mesi di dati dal vivo (con l'avvio ogni 10 minuti dal 23/12) per un giudizio.
 
 **Verifica sulle 17 monete mai usate (25/11/2026, `verifica_monete_nuove_btc_guida_rev1.py`, criterio fissato prima: netto > +0,05 R, senza le 10 migliori > 0, annuo > 0):**
 - 🎯 Cecchino **PROMOSSO in modo netto**: netto +0,36 R (come sulle 12 d'origine), prova +0,36 / verifica +0,36, senza le 10 migliori +0,09 R, +22 %/anno, calo −19 %; 12 monete su 17 positive; anni +22/+48/+6/+41/−11 %.
