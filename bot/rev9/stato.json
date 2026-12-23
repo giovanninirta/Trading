@@ -3,32 +3,32 @@
  "posizioni": [],
  "ultima_candela": {
   "long": 0,
-  "short": 1797033600
+  "short": 1797984000
  },
  "chiuse": 0,
  "vinte": 0,
  "somma_r": 0.0,
  "segnali": {
   "long": 0,
-  "short": 8
+  "short": 12
  },
  "ultimo_segnale": {
   "short": {
-   "t": 1796889600,
-   "z": -0.8246860855744037,
-   "pct": -0.03895743245923755,
+   "t": 1797868800,
+   "z": -0.44567325907526006,
+   "pct": -0.017520567622861583,
    "monete": [],
-   "nota": "saltate le 2 piu' deboli"
+   "nota": "saltato: controllo arrivato 349 minuti dopo la chiusura"
   }
  },
  "btc_ultima": {
   "short": {
-   "t": 1797033600,
-   "z": 0.2524060052498922,
-   "pct": 0.011336998678770804,
-   "atr": 2045.6295384736725,
-   "prezzo": 47458.0,
-   "sma": 66728.51875,
+   "t": 1797984000,
+   "z": -0.32199445527560533,
+   "pct": -0.012297815574453863,
+   "atr": 1813.6632042700865,
+   "prezzo": 47386.0,
+   "sma": 59554.5125,
    "ore": 8
   }
  },
