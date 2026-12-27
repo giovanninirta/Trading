@@ -1,7 +1,7 @@
 {
  "capitale": 2000.0,
  "posizioni": [],
- "ultima_candela": 1798329600,
+ "ultima_candela": 1798344000,
  "chiuse": 0,
  "vinte": 0,
  "somma_r": 0.0,
@@ -14,11 +14,11 @@
   "nota": "saltato: controllo arrivato 173 minuti dopo la chiusura"
  },
  "btc_ultima": {
-  "t": 1798329600,
-  "z": -0.05707853372047938,
-  "pct": -0.0010343778521447744,
-  "atr": 853.4696562218653,
-  "prezzo": 49254.0
+  "t": 1798344000,
+  "z": 0.36318512748588244,
+  "pct": 0.006293905063548211,
+  "atr": 828.4478110097981,
+  "prezzo": 49564.0
  },
  "avvio": 1795635930
 }
