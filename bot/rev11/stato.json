@@ -3,7 +3,7 @@
  "posizioni": [],
  "ordini": [],
  "scaduti": 0,
- "ultima_candela": 1798430400,
+ "ultima_candela": 1798444800,
  "chiuse": 0,
  "vinte": 0,
  "somma_r": 0.0,
@@ -16,11 +16,11 @@
   "nota": "saltato: controllo arrivato 173 minuti dopo la chiusura"
  },
  "btc_ultima": {
-  "t": 1798430400,
-  "z": -0.7065172976586531,
-  "pct": -0.012500772288238537,
-  "atr": 865.490729420234,
-  "prezzo": 47950.0
+  "t": 1798444800,
+  "z": 0.17678216274268038,
+  "pct": 0.0031908237747653168,
+  "atr": 842.22393721408,
+  "prezzo": 48103.0
  },
  "avvio": 1795726854
 }
