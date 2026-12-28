@@ -3,19 +3,19 @@
 
 ## ➡️ 2.000,00 $   (+0,00 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 31 giorni · ultimo controllo 2026-12-28 04:01 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 32 giorni · ultimo controllo 2026-12-28 08:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
-| **0** | **0** | **0 %** | **+0,00 R** | **long 1 / short 13** |
+| **0** | **0** | **0 %** | **+0,00 R** | **long 1 / short 14** |
 
 **BTC adesso:**
-- long: candela 4 h chiusa alle 2026-12-28 04:00 UTC: **-0,8 ATR (serve oltre 2,0)**
-- short: candela 8 h chiusa alle 2026-12-28 00:00 UTC: **-1,31 % (serve sotto -1,50 %), BTC sotto la media 160**
+- long: candela 4 h chiusa alle 2026-12-28 08:00 UTC: **-0,7 ATR (serve oltre 2,0)**
+- short: candela 8 h chiusa alle 2026-12-28 08:00 UTC: **-2,64 % (serve sotto -1,50 %), BTC sotto la media 160**
 
 **Ultimo segnale long:** 2026-12-23 00:00 UTC, BTC +5,67 % (+2,6 ATR) → nessuna moneta abbastanza mossa · saltato: controllo arrivato 173 minuti dopo la chiusura
 
-**Ultimo segnale short:** 2026-12-23 16:00 UTC, BTC -1,59 % (-0,4 ATR) → nessuna moneta abbastanza mossa · saltate le 2 piu' deboli
+**Ultimo segnale short:** 2026-12-28 08:00 UTC, BTC -2,64 % (-0,9 ATR) → nessuna moneta abbastanza mossa · saltate le 2 piu' deboli
 
 ---
 
