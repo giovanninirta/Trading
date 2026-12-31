@@ -13,8 +13,8 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798715700,
-   "ultima_chiusura": 0.04489,
+   "ultimo_15m": 1798716600,
+   "ultima_chiusura": 0.04487,
    "z": 2.011890321433649,
    "eseguito": 1798675281
   },
@@ -30,7 +30,7 @@
    "fase2": false,
    "quantita": 96.65513011095689,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798715700,
+   "ultimo_15m": 1798716600,
    "ultima_chiusura": 10.348,
    "z": 1.8133083953761286,
    "eseguito": 1798675281
