@@ -1,13 +1,13 @@
 # 🎯 Cecchino + Short
 **BTC guida long + short · Rev 10 · SIMULATO** (nessun ordine reale)
 
-## ⬆️ 2.024,86 $   (+1,24 %)
+## ⬆️ 2.032,60 $   (+1,63 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 05:50 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 06:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
-| **5** | **0** | **0 %** | **+0,00 R** | **long 2 / short 14** |
+| **4** | **1** | **0 %** | **-1,14 R** | **long 2 / short 14** |
 
 **BTC adesso:**
 - long: candela 4 h chiusa alle 2026-12-31 04:00 UTC: **+1,3 ATR (serve oltre 2,0)**
@@ -17,15 +17,20 @@ Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo
 
 | | Lato | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Risultato | Stop | Fase | Da |
 |---|---|---|--:|--:|--:|--:|:-:|--:|
-| 🔴 **SAND** | long | 2026-12-31 00:01 | 0,0294 | 0,0289 | -14,89 $ | 0,0289 | 1 | 6 h |
-| 🟢 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1949 | +8,81 $ | 0,1887 | 1 | 6 h |
-| 🟢 **AXS** | long | 2026-12-31 00:01 | 0,5371 | 0,5535 | +30,62 $ | 0,5417 | 1 | 6 h |
-| 🔴 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0453 | -5,41 $ | 0,0446 | 1 | 6 h |
-| 🟢 **AAVE** | long | 2026-12-31 00:01 | 96,9400 | 97,9600 | +5,74 $ | 96,9400 | 1 | 6 h |
+| 🟢 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1955 | +11,11 $ | 0,1887 | 1 | 6 h |
+| 🟢 **AXS** | long | 2026-12-31 00:01 | 0,5371 | 0,5554 | +34,17 $ | 0,5428 | 1 | 6 h |
+| 🔴 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0454 | -3,40 $ | 0,0446 | 1 | 6 h |
+| 🟢 **AAVE** | long | 2026-12-31 00:01 | 96,9400 | 98,3200 | +7,76 $ | 96,9400 | 1 | 6 h |
 
 **Ultimo segnale long:** 2026-12-31 00:00 UTC, BTC +3,28 % (+2,1 ATR) → SAND (+4,1 ATR), XTZ (+2,5 ATR), AXS (+2,3 ATR), MANA (+2,0 ATR), AAVE (+1,8 ATR), COMP (+1,8 ATR), INJ (+1,7 ATR), LINK (+1,7 ATR)
 
 **Ultimo segnale short:** 2026-12-28 08:00 UTC, BTC -2,64 % (-0,9 ATR) → nessuna moneta abbastanza mossa · saltate le 2 piu' deboli
+
+### Ultime operazioni chiuse
+
+| | Moneta | Lato | Entrata | Uscita | Risultato | R | Motivo |
+|---|---|---|---|---|--:|--:|---|
+| ❌ | SAND | long | 2026-12-31 00:00 | 2026-12-31 06:00 | -17,03 $ | -1,14 | stop iniziale |
 
 ---
 

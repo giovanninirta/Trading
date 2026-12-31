@@ -1,22 +1,6 @@
 {
- "capitale": 2000.0,
+ "capitale": 1982.9753195070664,
  "posizioni": [
-  {
-   "moneta": "SAND",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675274,
-   "prezzo": 0.02943,
-   "atr": 0.000503635522050752,
-   "stop": 0.02892636447794925,
-   "stop0": 0.02892636447794925,
-   "massimo": 0.02984,
-   "fase2": false,
-   "quantita": 29783.443270485648,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798695000,
-   "ultima_chiusura": 0.029,
-   "z": 4.130148407823904
-  },
   {
    "moneta": "XTZ",
    "ingresso": 1798675200,
@@ -29,7 +13,7 @@
    "fase2": false,
    "quantita": 3828.882002453765,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798695000,
+   "ultimo_15m": 1798695900,
    "ultima_chiusura": 0.1953,
    "z": 2.4584895095812733
   },
@@ -39,14 +23,14 @@
    "entrata_t": 1798675274,
    "prezzo": 0.5371,
    "atr": 0.00803716425143705,
-   "stop": 0.5417442536228444,
+   "stop": 0.5428442536228444,
    "stop0": 0.5290628357485629,
-   "massimo": 0.5538,
+   "massimo": 0.5549,
    "fase2": false,
    "quantita": 1866.3299057647025,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798695000,
-   "ultima_chiusura": 0.5538,
+   "ultimo_15m": 1798695900,
+   "ultima_chiusura": 0.5549,
    "z": 2.3136443364423576
   },
   {
@@ -61,8 +45,8 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798695000,
-   "ultima_chiusura": 0.04535,
+   "ultimo_15m": 1798695900,
+   "ultima_chiusura": 0.04525,
    "z": 2.011890321433649
   },
   {
@@ -77,15 +61,15 @@
    "fase2": false,
    "quantita": 5.621640777016941,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798695000,
-   "ultima_chiusura": 97.91,
+   "ultimo_15m": 1798695900,
+   "ultima_chiusura": 98.2,
    "z": 1.8232454287001794
   }
  ],
  "ultima_candela": 1798675200,
- "chiuse": 0,
+ "chiuse": 1,
  "vinte": 0,
- "somma_r": 0.0,
+ "somma_r": -1.1349786995289017,
  "segnali": 2,
  "ultimo_segnale": {
   "t": 1798675200,
@@ -110,5 +94,17 @@
   "atr": 911.1952913462544,
   "prezzo": 51067.0
  },
- "avvio": 1795635930
+ "avvio": 1795635930,
+ "ultime": [
+  {
+   "moneta": "SAND",
+   "entrata": 1798675200,
+   "uscita": 1798696800,
+   "prezzo_in": 0.02943,
+   "prezzo_out": 0.028901423656705973,
+   "r": -1.1349786995289017,
+   "usd": -17.024680492933527,
+   "nota": "stop iniziale"
+  }
+ ]
 }
