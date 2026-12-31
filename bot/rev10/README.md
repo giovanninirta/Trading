@@ -1,9 +1,9 @@
 # 🎯 Cecchino + Short
 **BTC guida long + short · Rev 10 · SIMULATO** (nessun ordine reale)
 
-## ⬆️ 2.045,70 $   (+2,28 %)
+## ⬆️ 2.032,19 $   (+1,61 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 06:31 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 06:48 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
@@ -17,10 +17,10 @@ Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo
 
 | | Lato | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Risultato | Stop | Fase | Da |
 |---|---|---|--:|--:|--:|--:|:-:|--:|
-| 🟢 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1953 | +10,34 $ | 0,1887 | 1 | 7 h |
-| 🟢 **AXS** | long | 2026-12-31 00:01 | 0,5371 | 0,5589 | +40,70 $ | 0,5462 | 1 | 7 h |
-| 🟢 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0459 | +5,10 $ | 0,0446 | 1 | 7 h |
-| 🟢 **AAVE** | long | 2026-12-31 00:01 | 96,9400 | 98,1100 | +6,58 $ | 96,9400 | 1 | 7 h |
+| 🟢 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1949 | +8,81 $ | 0,1887 | 1 | 7 h |
+| 🟢 **AXS** | long | 2026-12-31 00:01 | 0,5371 | 0,5540 | +31,55 $ | 0,5462 | 1 | 7 h |
+| 🟢 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0457 | +1,55 $ | 0,0446 | 1 | 7 h |
+| 🟢 **AAVE** | long | 2026-12-31 00:01 | 96,9400 | 98,2400 | +7,31 $ | 96,9400 | 1 | 7 h |
 
 **Ultimo segnale long:** 2026-12-31 00:00 UTC, BTC +3,28 % (+2,1 ATR) → SAND (+4,1 ATR), XTZ (+2,5 ATR), AXS (+2,3 ATR), MANA (+2,0 ATR), AAVE (+1,8 ATR), COMP (+1,8 ATR), INJ (+1,7 ATR), LINK (+1,7 ATR)
 
