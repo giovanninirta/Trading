@@ -1,5 +1,5 @@
 {
- "capitale": 1982.9753195070664,
+ "capitale": 1982.0719298572237,
  "posizioni": [
   {
    "moneta": "XTZ",
@@ -7,14 +7,14 @@
    "entrata_t": 1798675274,
    "prezzo": 0.1926,
    "atr": 0.003917592652473265,
-   "stop": 0.18868240734752673,
+   "stop": 0.1926,
    "stop0": 0.18868240734752673,
-   "massimo": 0.1963,
+   "massimo": 0.1966,
    "fase2": false,
    "quantita": 3828.882002453765,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 0.1963,
+   "ultimo_15m": 1798704000,
+   "ultima_chiusura": 0.1966,
    "z": 2.4584895095812733
   },
   {
@@ -29,8 +29,8 @@
    "fase2": false,
    "quantita": 1866.3299057647025,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 0.5517,
+   "ultimo_15m": 1798704000,
+   "ultima_chiusura": 0.5515,
    "z": 2.3136443364423576
   },
   {
@@ -45,31 +45,15 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 0.04557,
+   "ultimo_15m": 1798704000,
+   "ultima_chiusura": 0.04541,
    "z": 2.011890321433649
-  },
-  {
-   "moneta": "AAVE",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675274,
-   "prezzo": 96.94,
-   "atr": 2.668260138805871,
-   "stop": 96.94,
-   "stop0": 94.27173986119412,
-   "massimo": 100.26,
-   "fase2": false,
-   "quantita": 5.621640777016941,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 97.61,
-   "z": 1.8232454287001794
   }
  ],
  "ultima_candela": 1798689600,
- "chiuse": 1,
+ "chiuse": 2,
  "vinte": 0,
- "somma_r": -1.1349786995289017,
+ "somma_r": -1.1952046761850852,
  "segnali": 2,
  "ultimo_segnale": {
   "t": 1798675200,
@@ -96,6 +80,16 @@
  },
  "avvio": 1795635930,
  "ultime": [
+  {
+   "moneta": "AAVE",
+   "entrata": 1798675200,
+   "uscita": 1798704900,
+   "prezzo_in": 96.94,
+   "prezzo_out": 96.92500386737481,
+   "r": -0.060225976656183566,
+   "usd": -0.9033896498427535,
+   "nota": "pareggio"
+  },
   {
    "moneta": "SAND",
    "entrata": 1798675200,

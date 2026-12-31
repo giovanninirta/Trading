@@ -1,13 +1,13 @@
 # 🎯 Cecchino 29
 **BTC guida · versione C · Rev 8 · SIMULATO** (nessun ordine reale)
 
-## ⬆️ 2.026,49 $   (+1,32 %)
+## ⬆️ 2.021,91 $   (+1,10 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 08:01 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 08:20 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC |
 |:-:|:-:|:-:|:-:|:-:|
-| **4** | **1** | **0 %** | **-1,13 R** | **2** |
+| **3** | **2** | **0 %** | **-0,60 R** | **2** |
 
 **BTC adesso:** ultima candela 4h chiusa alle 2026-12-31 08:00: **+0,2 ATR (serve oltre 2,0)**
 
@@ -15,10 +15,9 @@ Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo
 
 | | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Variazione | Risultato | Stop | Fase | Da |
 |---|---|--:|--:|--:|--:|--:|:-:|--:|
-| 🟢 **XTZ** | 2026-12-31 00:01 | 0,1926 | 0,1960 | +1,8 % | +13,02 $ | 0,1887 | 1 | 8 h |
-| 🟢 **AXS** | 2026-12-31 00:01 | 0,5371 | 0,5518 | +2,7 % | +27,44 $ | 0,5462 | 1 | 8 h |
-| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0456 | -0,0 % | -0,31 $ | 0,0447 | 1 | 8 h |
-| 🟢 **AAVE** | 2026-12-31 00:01 | 96,9400 | 97,5400 | +0,6 % | +3,37 $ | 96,9400 | 1 | 8 h |
+| 🟢 **XTZ** | 2026-12-31 00:01 | 0,1926 | 0,1966 | +2,1 % | +15,32 $ | 0,1926 | 1 | 8 h |
+| 🟢 **AXS** | 2026-12-31 00:01 | 0,5371 | 0,5509 | +2,6 % | +25,76 $ | 0,5462 | 1 | 8 h |
+| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0456 | -0,2 % | -1,24 $ | 0,0447 | 1 | 8 h |
 
 **Ultimo scatto di BTC:** 2026-12-31 00:00 UTC, +2,1 ATR (+3,28 %) → SAND (4,1 ATR), XTZ (2,5 ATR), AXS (2,3 ATR), MANA (2,0 ATR), AAVE (1,8 ATR), COMP (1,8 ATR), INJ (1,7 ATR), LINK (1,7 ATR)
 
@@ -26,6 +25,7 @@ Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo
 
 | | Moneta | Entrata | Uscita | Risultato | R | Motivo |
 |---|---|---|---|--:|--:|---|
+| ❌ | AAVE | 2026-12-31 00:00 | 2026-12-31 08:15 | -0,90 $ | -0,06 | pareggio |
 | ❌ | SAND | 2026-12-31 00:00 | 2026-12-31 06:00 | -17,02 $ | -1,13 | stop iniziale |
 
 ---

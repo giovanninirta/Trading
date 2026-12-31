@@ -1,5 +1,5 @@
 {
- "capitale": 1982.9749698127212,
+ "capitale": 1982.0432616933217,
  "posizioni": [
   {
    "moneta": "XTZ",
@@ -8,14 +8,14 @@
    "entrata_t": 1798675278,
    "prezzo": 0.1926,
    "atr": 0.003916771527672922,
-   "stop": 0.18868322847232707,
+   "stop": 0.1926,
    "stop0": 0.18868322847232707,
-   "estremo": 0.1963,
+   "estremo": 0.1966,
    "fase2": false,
    "quantita": 3829.6847018064327,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 0.1963,
+   "ultimo_15m": 1798704000,
+   "ultima_chiusura": 0.1966,
    "z": 2.4591184691634935
   },
   {
@@ -31,8 +31,8 @@
    "fase2": false,
    "quantita": 1866.9688104054997,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 0.5517,
+   "ultimo_15m": 1798704000,
+   "ultima_chiusura": 0.5515,
    "z": 2.31457738853256
   },
   {
@@ -48,35 +48,18 @@
    "fase2": false,
    "quantita": 15465.244107829954,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 0.04557,
+   "ultimo_15m": 1798704000,
+   "ultima_chiusura": 0.04541,
    "z": 2.0121040678375426
-  },
-  {
-   "moneta": "AAVE",
-   "lato": "long",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675278,
-   "prezzo": 96.94,
-   "atr": 2.6675642977765266,
-   "stop": 96.94,
-   "stop0": 94.27243570222348,
-   "estremo": 100.26,
-   "fase2": false,
-   "quantita": 5.623107196517373,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798703100,
-   "ultima_chiusura": 97.61,
-   "z": 1.8237991667268112
   }
  ],
  "ultima_candela": {
   "long": 1798689600,
   "short": 1798675200
  },
- "chiuse": 1,
+ "chiuse": 2,
  "vinte": 0,
- "somma_r": -1.1350020124852522,
+ "somma_r": -1.197115887111883,
  "segnali": {
   "long": 2,
   "short": 14
@@ -128,6 +111,17 @@
  },
  "avvio": 1795712313,
  "ultime": [
+  {
+   "moneta": "AAVE",
+   "lato": "long",
+   "entrata": 1798675200,
+   "uscita": 1798704900,
+   "prezzo_in": 96.94,
+   "prezzo_out": 96.92000618748067,
+   "r": -0.06211387462663086,
+   "usd": -0.9317081193994629,
+   "nota": "pareggio"
+  },
   {
    "moneta": "SAND",
    "lato": "long",
