@@ -3,13 +3,13 @@
 
 ## ⬇️ 1.973,64 $   (-1,32 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 16:01 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 20:01 UTC
 
 | Posizioni aperte | Ordini in attesa | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC | Ordini scaduti |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **0** | **0** | **5** | **40 %** | **-0,35 R** | **2** | **0** |
 
-**BTC adesso:** ultima candela 4h chiusa alle 2026-12-31 16:00: **-1,6 ATR (serve oltre 2,0)**
+**BTC adesso:** ultima candela 4h chiusa alle 2026-12-31 20:00: **-0,3 ATR (serve oltre 2,0)**
 
 **Ultimo scatto di BTC:** 2026-12-31 00:00 UTC, +2,1 ATR (+3,28 %) → SAND (4,1 ATR), XTZ (2,5 ATR), AXS (2,3 ATR), MANA (2,0 ATR), AAVE (1,8 ATR), COMP (1,8 ATR), INJ (1,7 ATR), LINK (1,7 ATR)
 
