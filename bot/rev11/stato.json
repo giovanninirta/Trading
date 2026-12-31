@@ -9,12 +9,12 @@
    "atr": 0.003917592652473265,
    "stop": 0.18874018734752673,
    "stop0": 0.18874018734752673,
-   "massimo": 0.1962,
+   "massimo": 0.1963,
    "fase2": false,
    "quantita": 3828.882002453765,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798702200,
-   "ultima_chiusura": 0.1962,
+   "ultimo_15m": 1798703100,
+   "ultima_chiusura": 0.1963,
    "z": 2.4584895095812733,
    "eseguito": 1798675281
   },
@@ -30,8 +30,8 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798702200,
-   "ultima_chiusura": 0.0454,
+   "ultimo_15m": 1798703100,
+   "ultima_chiusura": 0.04557,
    "z": 2.011890321433649,
    "eseguito": 1798675281
   },
@@ -47,7 +47,7 @@
    "fase2": false,
    "quantita": 96.65513011095689,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798702200,
+   "ultimo_15m": 1798703100,
    "ultima_chiusura": 10.384,
    "z": 1.8133083953761286,
    "eseguito": 1798675281
@@ -64,15 +64,15 @@
    "fase2": false,
    "quantita": 93.03168888023438,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798702200,
-   "ultima_chiusura": 7.775,
+   "ultimo_15m": 1798703100,
+   "ultima_chiusura": 7.765,
    "z": 1.7104428044224607,
    "eseguito": 1798675846
   }
  ],
  "ordini": [],
  "scaduti": 0,
- "ultima_candela": 1798675200,
+ "ultima_candela": 1798689600,
  "chiuse": 1,
  "vinte": 0,
  "somma_r": -1.134873687506426,
@@ -94,11 +94,11 @@
   "nota": ""
  },
  "btc_ultima": {
-  "t": 1798675200,
-  "z": 1.3396863837086255,
-  "pct": 0.02252613031116102,
-  "atr": 911.1952913462544,
-  "prezzo": 51067.0
+  "t": 1798689600,
+  "z": 0.15472916813717766,
+  "pct": 0.002761078583037868,
+  "atr": 891.1075627903978,
+  "prezzo": 51208.0
  },
  "avvio": 1795726854,
  "ultime": [

@@ -1,24 +1,24 @@
 # 🎯 Cecchino 29
 **BTC guida · versione C · Rev 8 · SIMULATO** (nessun ordine reale)
 
-## ⬆️ 2.027,92 $   (+1,40 %)
+## ⬆️ 2.026,49 $   (+1,32 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 07:50 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 08:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC |
 |:-:|:-:|:-:|:-:|:-:|
 | **4** | **1** | **0 %** | **-1,13 R** | **2** |
 
-**BTC adesso:** ultima candela 4h chiusa alle 2026-12-31 04:00: **+1,3 ATR (serve oltre 2,0)**
+**BTC adesso:** ultima candela 4h chiusa alle 2026-12-31 08:00: **+0,2 ATR (serve oltre 2,0)**
 
 ### Posizioni aperte
 
 | | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Variazione | Risultato | Stop | Fase | Da |
 |---|---|--:|--:|--:|--:|--:|:-:|--:|
-| 🟢 **XTZ** | 2026-12-31 00:01 | 0,1926 | 0,1959 | +1,7 % | +12,64 $ | 0,1887 | 1 | 8 h |
-| 🟢 **AXS** | 2026-12-31 00:01 | 0,5371 | 0,5517 | +2,7 % | +27,25 $ | 0,5462 | 1 | 8 h |
-| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0456 | -0,1 % | -0,62 $ | 0,0447 | 1 | 8 h |
-| 🟢 **AAVE** | 2026-12-31 00:01 | 96,9400 | 97,9500 | +1,0 % | +5,68 $ | 96,9400 | 1 | 8 h |
+| 🟢 **XTZ** | 2026-12-31 00:01 | 0,1926 | 0,1960 | +1,8 % | +13,02 $ | 0,1887 | 1 | 8 h |
+| 🟢 **AXS** | 2026-12-31 00:01 | 0,5371 | 0,5518 | +2,7 % | +27,44 $ | 0,5462 | 1 | 8 h |
+| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0456 | -0,0 % | -0,31 $ | 0,0447 | 1 | 8 h |
+| 🟢 **AAVE** | 2026-12-31 00:01 | 96,9400 | 97,5400 | +0,6 % | +3,37 $ | 96,9400 | 1 | 8 h |
 
 **Ultimo scatto di BTC:** 2026-12-31 00:00 UTC, +2,1 ATR (+3,28 %) → SAND (4,1 ATR), XTZ (2,5 ATR), AXS (2,3 ATR), MANA (2,0 ATR), AAVE (1,8 ATR), COMP (1,8 ATR), INJ (1,7 ATR), LINK (1,7 ATR)
 
@@ -38,7 +38,7 @@ Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo
 
 ### 1 · Aspetta lo scatto di BTC
 Ogni 4 ore, alla chiusura della candela (01, 05, 09, 13, 17, 21 ora italiana d'inverno; un'ora dopo d'estate), il bot guarda quanto e' salita BTC.
-C'e' uno **scatto** quando BTC chiude la candela da 4 ore **in salita di oltre 2,0 volte il suo ATR**. L'ATR e' l'oscillazione media di BTC nelle ultime 14 candele da 4 ore: la soglia si adatta da sola, piu' alta quando il mercato e' agitato, piu' bassa quando e' calmo. Con i prezzi di oggi (ATR di BTC circa 911 $) vuol dire una salita di almeno **1.822 $**, cioe' circa **3,6 %** in 4 ore.
+C'e' uno **scatto** quando BTC chiude la candela da 4 ore **in salita di oltre 2,0 volte il suo ATR**. L'ATR e' l'oscillazione media di BTC nelle ultime 14 candele da 4 ore: la soglia si adatta da sola, piu' alta quando il mercato e' agitato, piu' bassa quando e' calmo. Con i prezzi di oggi (ATR di BTC circa 891 $) vuol dire una salita di almeno **1.782 $**, cioe' circa **3,5 %** in 4 ore.
 Le candele rosse non contano: il bot compra soltanto (solo long).
 
 ### 2 · Sceglie le monete
