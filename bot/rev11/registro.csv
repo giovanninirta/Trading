@@ -12,3 +12,4 @@ data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-12-31 00:01,XTZ,COMPRA,0.192658,0.18874,,,2000.00,"ordine stop eseguito (livello 0.191192), BTC +2.1 ATR, moneta +2.5 ATR, posizione 738 $"
 2026-12-31 00:01,MANA,COMPRA,0.0455937,0.0446237,,,2000.00,"ordine stop eseguito (livello 0.045317), BTC +2.1 ATR, moneta +2.0 ATR, posizione 705 $"
 2026-12-31 00:01,COMP,COMPRA,10.3101,10.1549,,,2000.00,"ordine stop eseguito (livello 10.2915), BTC +2.1 ATR, moneta +1.8 ATR, posizione 997 $"
+2026-12-31 00:10,LINK,COMPRA,7.64829,7.48706,,,2000.00,"ordine stop eseguito (livello 7.64412), BTC +2.1 ATR, moneta +1.7 ATR, posizione 712 $"
