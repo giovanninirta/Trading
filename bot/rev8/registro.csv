@@ -9,3 +9,4 @@ data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-12-31 08:15,AAVE,VENDE,96.925,96.94,-0.06,-0.90,1982.07,pareggio
 2026-12-31 10:45,AXS,VENDE,0.545895,0.546244,+0.99,+14.86,1996.94,trailing
 2026-12-31 11:00,XTZ,VENDE,0.194623,0.194824,+0.44,+6.61,2003.54,trailing
+2026-12-31 15:30,MANA,VENDE,0.044625,0.04466,-1.11,-16.66,1986.89,stop iniziale

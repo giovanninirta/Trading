@@ -1,30 +1,12 @@
 {
- "capitale": 1990.450081304079,
- "posizioni": [
-  {
-   "moneta": "MANA",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675281,
-   "prezzo": 0.045593674,
-   "atr": 0.0009700060291535814,
-   "stop": 0.044623667970846416,
-   "stop0": 0.044623667970846416,
-   "massimo": 0.04636,
-   "fase2": false,
-   "quantita": 15463.821408500744,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798729200,
-   "ultima_chiusura": 0.04466,
-   "z": 2.011890321433649,
-   "eseguito": 1798675281
-  }
- ],
+ "capitale": 1973.6409160394917,
+ "posizioni": [],
  "ordini": [],
  "scaduti": 0,
  "ultima_candela": 1798704000,
- "chiuse": 4,
+ "chiuse": 5,
  "vinte": 2,
- "somma_r": -0.6366612463947168,
+ "somma_r": -1.757272264033875,
  "segnali": 2,
  "ultimo_segnale": {
   "t": 1798675200,
@@ -51,6 +33,16 @@
  },
  "avvio": 1795726854,
  "ultime": [
+  {
+   "moneta": "MANA",
+   "entrata": 1798675200,
+   "uscita": 1798731000,
+   "prezzo_in": 0.045593674,
+   "prezzo_out": 0.04457862894295165,
+   "r": -1.1206110176391582,
+   "usd": -16.80916526458737,
+   "nota": "stop iniziale"
+  },
   {
    "moneta": "COMP",
    "entrata": 1798675200,

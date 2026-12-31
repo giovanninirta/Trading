@@ -1,27 +1,10 @@
 {
- "capitale": 2003.5447545188626,
- "posizioni": [
-  {
-   "moneta": "MANA",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675274,
-   "prezzo": 0.04563,
-   "atr": 0.0009700060291535814,
-   "stop": 0.04465999397084641,
-   "stop0": 0.04465999397084641,
-   "massimo": 0.04636,
-   "fase2": false,
-   "quantita": 15463.821408500744,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798729200,
-   "ultima_chiusura": 0.04466,
-   "z": 2.011890321433649
-  }
- ],
+ "capitale": 1986.8891602227227,
+ "posizioni": [],
  "ultima_candela": 1798704000,
- "chiuse": 4,
+ "chiuse": 5,
  "vinte": 2,
- "somma_r": 0.23631696792417523,
+ "somma_r": -0.8740559851518266,
  "segnali": 2,
  "ultimo_segnale": {
   "t": 1798675200,
@@ -48,6 +31,16 @@
  },
  "avvio": 1795635930,
  "ultime": [
+  {
+   "moneta": "MANA",
+   "entrata": 1798675200,
+   "uscita": 1798731000,
+   "prezzo_in": 0.04563,
+   "prezzo_out": 0.04462495081898049,
+   "r": -1.1103729530760018,
+   "usd": -16.655594296140027,
+   "nota": "stop iniziale"
+  },
   {
    "moneta": "XTZ",
    "entrata": 1798675200,
