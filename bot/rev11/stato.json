@@ -1,5 +1,5 @@
 {
- "capitale": 1982.9768946874035,
+ "capitale": 1986.576761509537,
  "posizioni": [
   {
    "moneta": "XTZ",
@@ -13,8 +13,8 @@
    "fase2": false,
    "quantita": 3828.882002453765,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798707600,
-   "ultima_chiusura": 0.1989,
+   "ultimo_15m": 1798708500,
+   "ultima_chiusura": 0.1995,
    "z": 2.4584895095812733,
    "eseguito": 1798675281
   },
@@ -30,7 +30,7 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798707600,
+   "ultimo_15m": 1798708500,
    "ultima_chiusura": 0.04564,
    "z": 2.011890321433649,
    "eseguito": 1798675281
@@ -47,35 +47,18 @@
    "fase2": false,
    "quantita": 96.65513011095689,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798707600,
+   "ultimo_15m": 1798708500,
    "ultima_chiusura": 10.4,
    "z": 1.8133083953761286,
    "eseguito": 1798675281
-  },
-  {
-   "moneta": "LINK",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675846,
-   "prezzo": 7.648293799999999,
-   "atr": 0.16123538313176747,
-   "stop": 7.700146925302349,
-   "stop0": 7.487058416868232,
-   "massimo": 7.942,
-   "fase2": false,
-   "quantita": 93.03168888023438,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798707600,
-   "ultima_chiusura": 7.714,
-   "z": 1.7104428044224607,
-   "eseguito": 1798675846
   }
  ],
  "ordini": [],
  "scaduti": 0,
  "ultima_candela": 1798689600,
- "chiuse": 1,
- "vinte": 0,
- "somma_r": -1.134873687506426,
+ "chiuse": 2,
+ "vinte": 1,
+ "somma_r": -0.8948825660308619,
  "segnali": 2,
  "ultimo_segnale": {
   "t": 1798675200,
@@ -102,6 +85,16 @@
  },
  "avvio": 1795726854,
  "ultime": [
+  {
+   "moneta": "LINK",
+   "entrata": 1798675200,
+   "uscita": 1798709400,
+   "prezzo_in": 7.648293799999999,
+   "prezzo_out": 7.698639948932337,
+   "r": 0.23999112147556406,
+   "usd": 3.599866822133461,
+   "nota": "trailing"
+  },
   {
    "moneta": "SAND",
    "entrata": 1798675200,
