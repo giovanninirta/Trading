@@ -1,9 +1,9 @@
 # 🎯 Cecchino 29
 **BTC guida · versione C · Rev 8 · SIMULATO** (nessun ordine reale)
 
-## ⬇️ 1.994,42 $   (-0,28 %)
+## ⬇️ 1.991,33 $   (-0,43 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 14:01 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 14:20 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC |
 |:-:|:-:|:-:|:-:|:-:|
@@ -15,7 +15,7 @@ Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo
 
 | | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Variazione | Risultato | Stop | Fase | Da |
 |---|---|--:|--:|--:|--:|--:|:-:|--:|
-| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0450 | -1,3 % | -9,12 $ | 0,0447 | 1 | 14 h |
+| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0448 | -1,7 % | -12,22 $ | 0,0447 | 1 | 14 h |
 
 **Ultimo scatto di BTC:** 2026-12-31 00:00 UTC, +2,1 ATR (+3,28 %) → SAND (4,1 ATR), XTZ (2,5 ATR), AXS (2,3 ATR), MANA (2,0 ATR), AAVE (1,8 ATR), COMP (1,8 ATR), INJ (1,7 ATR), LINK (1,7 ATR)
 
