@@ -1,5 +1,5 @@
 {
- "capitale": 1992.963783580756,
+ "capitale": 1990.450081304079,
  "posizioni": [
   {
    "moneta": "MANA",
@@ -13,35 +13,18 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798717500,
+   "ultimo_15m": 1798718400,
    "ultima_chiusura": 0.04487,
    "z": 2.011890321433649,
-   "eseguito": 1798675281
-  },
-  {
-   "moneta": "COMP",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675281,
-   "prezzo": 10.3100921,
-   "atr": 0.15519093485033322,
-   "stop": 10.3100921,
-   "stop0": 10.154901165149667,
-   "massimo": 10.492,
-   "fase2": false,
-   "quantita": 96.65513011095689,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798717500,
-   "ultima_chiusura": 10.348,
-   "z": 1.8133083953761286,
    "eseguito": 1798675281
   }
  ],
  "ordini": [],
  "scaduti": 0,
  "ultima_candela": 1798704000,
- "chiuse": 3,
+ "chiuse": 4,
  "vinte": 2,
- "somma_r": -0.46908109461625896,
+ "somma_r": -0.6366612463947168,
  "segnali": 2,
  "ultimo_segnale": {
   "t": 1798675200,
@@ -68,6 +51,16 @@
  },
  "avvio": 1795726854,
  "ultime": [
+  {
+   "moneta": "COMP",
+   "entrata": 1798675200,
+   "uscita": 1798719300,
+   "prezzo_in": 10.3100921,
+   "prezzo_out": 10.300091040634397,
+   "r": -0.16758015177845775,
+   "usd": -2.513702276676866,
+   "nota": "pareggio"
+  },
   {
    "moneta": "XTZ",
    "entrata": 1798675200,
