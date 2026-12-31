@@ -1,2 +1,14 @@
 data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-12-23 02:52,BTC,SEGNALE SALTATO,,,,,2000.00,saltato: controllo arrivato 173 minuti dopo la chiusura
+2026-12-31 00:01,SAND,ORDINE STOP,0.0294304,,,,2000.00,"BTC +2.1 ATR, moneta +4.1 ATR, compra se sale a 0.0294304 entro 4 ore"
+2026-12-31 00:01,XTZ,ORDINE STOP,0.191192,,,,2000.00,"BTC +2.1 ATR, moneta +2.5 ATR, compra se sale a 0.191192 entro 4 ore"
+2026-12-31 00:01,AXS,ORDINE STOP,0.537704,,,,2000.00,"BTC +2.1 ATR, moneta +2.3 ATR, compra se sale a 0.537704 entro 4 ore"
+2026-12-31 00:01,MANA,ORDINE STOP,0.045317,,,,2000.00,"BTC +2.1 ATR, moneta +2.0 ATR, compra se sale a 0.045317 entro 4 ore"
+2026-12-31 00:01,AAVE,ORDINE STOP,97.0368,,,,2000.00,"BTC +2.1 ATR, moneta +1.8 ATR, compra se sale a 97.0368 entro 4 ore"
+2026-12-31 00:01,COMP,ORDINE STOP,10.2915,,,,2000.00,"BTC +2.1 ATR, moneta +1.8 ATR, compra se sale a 10.2915 entro 4 ore"
+2026-12-31 00:01,INJ,ORDINE STOP,5.15358,,,,2000.00,"BTC +2.1 ATR, moneta +1.7 ATR, compra se sale a 5.15358 entro 4 ore"
+2026-12-31 00:01,LINK,ORDINE STOP,7.64412,,,,2000.00,"BTC +2.1 ATR, moneta +1.7 ATR, compra se sale a 7.64412 entro 4 ore"
+2026-12-31 00:01,SAND,COMPRA,0.0294788,0.0289752,,,2000.00,"ordine stop eseguito (livello 0.0294304), BTC +2.1 ATR, moneta +4.1 ATR, posizione 878 $"
+2026-12-31 00:01,XTZ,COMPRA,0.192658,0.18874,,,2000.00,"ordine stop eseguito (livello 0.191192), BTC +2.1 ATR, moneta +2.5 ATR, posizione 738 $"
+2026-12-31 00:01,MANA,COMPRA,0.0455937,0.0446237,,,2000.00,"ordine stop eseguito (livello 0.045317), BTC +2.1 ATR, moneta +2.0 ATR, posizione 705 $"
+2026-12-31 00:01,COMP,COMPRA,10.3101,10.1549,,,2000.00,"ordine stop eseguito (livello 10.2915), BTC +2.1 ATR, moneta +1.8 ATR, posizione 997 $"

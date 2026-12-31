@@ -1,15 +1,101 @@
 {
  "capitale": 2000.0,
- "posizioni": [],
+ "posizioni": [
+  {
+   "moneta": "SAND",
+   "lato": "long",
+   "ingresso": 1798675200,
+   "entrata_t": 1798675278,
+   "prezzo": 0.02943,
+   "atr": 0.000503549545768206,
+   "stop": 0.028926450454231794,
+   "stop0": 0.028926450454231794,
+   "estremo": 0.02943,
+   "fase2": false,
+   "quantita": 29788.528509376916,
+   "rischio_usd": 15.0,
+   "ultimo_15m": 0,
+   "ultima_chiusura": 0.02943,
+   "z": 4.131077681091569
+  },
+  {
+   "moneta": "XTZ",
+   "lato": "long",
+   "ingresso": 1798675200,
+   "entrata_t": 1798675278,
+   "prezzo": 0.1926,
+   "atr": 0.003916771527672922,
+   "stop": 0.18868322847232707,
+   "stop0": 0.18868322847232707,
+   "estremo": 0.1926,
+   "fase2": false,
+   "quantita": 3829.6847018064327,
+   "rischio_usd": 15.0,
+   "ultimo_15m": 0,
+   "ultima_chiusura": 0.1926,
+   "z": 2.4591184691634935
+  },
+  {
+   "moneta": "AXS",
+   "lato": "long",
+   "ingresso": 1798675200,
+   "entrata_t": 1798675278,
+   "prezzo": 0.5371,
+   "atr": 0.00803441381366304,
+   "stop": 0.529065586186337,
+   "stop0": 0.529065586186337,
+   "estremo": 0.5371,
+   "fase2": false,
+   "quantita": 1866.9688104054997,
+   "rischio_usd": 15.0,
+   "ultimo_15m": 0,
+   "ultima_chiusura": 0.5371,
+   "z": 2.31457738853256
+  },
+  {
+   "moneta": "MANA",
+   "lato": "long",
+   "ingresso": 1798675200,
+   "entrata_t": 1798675278,
+   "prezzo": 0.04561,
+   "atr": 0.0009699167950673081,
+   "stop": 0.04464008320493269,
+   "stop0": 0.04464008320493269,
+   "estremo": 0.04561,
+   "fase2": false,
+   "quantita": 15465.244107829954,
+   "rischio_usd": 15.0,
+   "ultimo_15m": 0,
+   "ultima_chiusura": 0.04561,
+   "z": 2.0121040678375426
+  },
+  {
+   "moneta": "AAVE",
+   "lato": "long",
+   "ingresso": 1798675200,
+   "entrata_t": 1798675278,
+   "prezzo": 96.94,
+   "atr": 2.6675642977765266,
+   "stop": 94.27243570222348,
+   "stop0": 94.27243570222348,
+   "estremo": 96.94,
+   "fase2": false,
+   "quantita": 5.623107196517373,
+   "rischio_usd": 15.0,
+   "ultimo_15m": 0,
+   "ultima_chiusura": 96.94,
+   "z": 1.8237991667268112
+  }
+ ],
  "ultima_candela": {
-  "long": 1798646400,
-  "short": 1798617600
+  "long": 1798660800,
+  "short": 1798646400
  },
  "chiuse": 0,
  "vinte": 0,
  "somma_r": 0.0,
  "segnali": {
-  "long": 1,
+  "long": 2,
   "short": 14
  },
  "ultimo_segnale": {
@@ -21,30 +107,39 @@
    "nota": "saltate le 2 piu' deboli"
   },
   "long": {
-   "t": 1797984000,
-   "z": 2.567690277685352,
-   "pct": 0.056693537729615384,
-   "monete": [],
-   "nota": "saltato: controllo arrivato 173 minuti dopo la chiusura"
+   "t": 1798675200,
+   "z": 2.11329944178123,
+   "pct": 0.03279841177930343,
+   "monete": [
+    "SAND (+4,1 ATR)",
+    "XTZ (+2,5 ATR)",
+    "AXS (+2,3 ATR)",
+    "MANA (+2,0 ATR)",
+    "AAVE (+1,8 ATR)",
+    "COMP (+1,8 ATR)",
+    "INJ (+1,7 ATR)",
+    "LINK (+1,7 ATR)"
+   ],
+   "nota": ""
   }
  },
  "btc_ultima": {
   "long": {
-   "t": 1798646400,
-   "z": -0.6368697164634047,
-   "pct": -0.009767984764401105,
-   "atr": 750.477520721497,
-   "prezzo": 48356.0,
+   "t": 1798660800,
+   "z": 2.11329944178123,
+   "pct": 0.03279841177930343,
+   "atr": 839.8077058275205,
+   "prezzo": 49942.0,
    "sma": null,
    "ore": 4
   },
   "short": {
-   "t": 1798617600,
-   "z": 0.1936603525044736,
-   "pct": 0.005414865143092529,
-   "atr": 1326.0953331508751,
-   "prezzo": 48833.0,
-   "sma": 55611.8375,
+   "t": 1798646400,
+   "z": 0.8362898135475201,
+   "pct": 0.02271005262834569,
+   "atr": 1361.3405450155703,
+   "prezzo": 49942.0,
+   "sma": 55450.975,
    "ore": 8
   }
  },

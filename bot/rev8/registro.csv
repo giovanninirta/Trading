@@ -1,2 +1,7 @@
 data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-12-23 02:52,BTC,SEGNALE SALTATO,,,,,2000.00,saltato: controllo arrivato 173 minuti dopo la chiusura
+2026-12-31 00:01,SAND,COMPRA,0.02943,0.0289264,,,2000.00,"BTC +2.1 ATR, moneta +4.1 ATR, posizione 877 $"
+2026-12-31 00:01,XTZ,COMPRA,0.1926,0.188682,,,2000.00,"BTC +2.1 ATR, moneta +2.5 ATR, posizione 737 $"
+2026-12-31 00:01,AXS,COMPRA,0.5371,0.529063,,,2000.00,"BTC +2.1 ATR, moneta +2.3 ATR, posizione 1002 $"
+2026-12-31 00:01,MANA,COMPRA,0.04563,0.04466,,,2000.00,"BTC +2.1 ATR, moneta +2.0 ATR, posizione 706 $"
+2026-12-31 00:01,AAVE,COMPRA,96.94,94.2717,,,2000.00,"BTC +2.1 ATR, moneta +1.8 ATR, posizione 545 $"
