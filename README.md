@@ -7,23 +7,23 @@ Tutti i bot sono **simulati**: seguono i prezzi veri di Kraken e registrano cosa
 <!-- RIEPILOGO -->
 ## 📡 Situazione adesso
 
-BTC **50.810 $** · aggiornato alle **03:20 UTC** del 31/12/2026 (ogni 10 minuti) · ATR 4 h di BTC 842 $
+BTC **50.804 $** · aggiornato alle **03:31 UTC** del 31/12/2026 (ogni 10 minuti) · ATR 4 h di BTC 842 $
 
 ### Quanto manca al prossimo segnale
 Il segnale conta solo **alla chiusura della candela**: guarda il movimento della candela in corso rispetto alla chiusura precedente.
 
 | Segnale (bot) | Candela in corso | Movimento adesso | Serve alla chiusura | Manca | Chiude |
 |---|---|--:|---|--:|---|
-| **Long, BTC oltre 2 ATR** (Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 00:00 | **+1,0 ATR** (+1,74 %) | oltre +2,0 ATR → BTC sopra **51.625 $** | **+1,0 ATR** = +816 $ (+1,61 %) | 04:00 UTC (tra 39 min) |
-| **Short, BTC sotto −1,5 %** (Cecchino + Short) | 8 h dalle 00:00 | **+1,74 %** | sotto −1,5 % → BTC sotto **49.193 $** e BTC sotto 58.224 $ (media 160 × 1,05): ✅ sì | **−3,18 %** = −1.617 $ | 08:00 UTC (tra 4 h 39 min) |
+| **Long, BTC oltre 2 ATR** (Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 00:00 | **+1,0 ATR** (+1,73 %) | oltre +2,0 ATR → BTC sopra **51.625 $** | **+1,0 ATR** = +821 $ (+1,62 %) | 04:00 UTC (tra 28 min) |
+| **Short, BTC sotto −1,5 %** (Cecchino + Short) | 8 h dalle 00:00 | **+1,73 %** | sotto −1,5 % → BTC sotto **49.193 $** e BTC sotto 58.224 $ (media 160 × 1,05): ✅ sì | **−3,17 %** = −1.612 $ | 08:00 UTC (tra 4 h 28 min) |
 
 ### Bot
 
 | Bot | Capitale (equity) | Risultato | Operazioni chiuse | Vinte | Risultato medio | Aperte | Ordini in attesa | Scatti BTC visti |
 |---|--:|--:|:-:|:-:|:-:|:-:|:-:|:-:|
-| [🎯 Cecchino 29](bot/rev8/README.md) | 🟢 **2.003,33 $** | +0,17 % | **0** | – | – | 5 | – | 2 |
-| [🎯 Cecchino 29 Stop](bot/rev11/README.md) | 🔴 **1.993,16 $** | −0,34 % | **0** | – | – | 5 | 0 | 2 |
-| [🎯 Cecchino + Short](bot/rev10/README.md) | 🟢 **2.003,65 $** | +0,18 % | **0** | – | – | 5 | – | 16 |
+| [🎯 Cecchino 29](bot/rev8/README.md) | 🟢 **2.004,65 $** | +0,23 % | **0** | – | – | 5 | – | 2 |
+| [🎯 Cecchino 29 Stop](bot/rev11/README.md) | 🔴 **1.993,13 $** | −0,34 % | **0** | – | – | 5 | 0 | 2 |
+| [🎯 Cecchino + Short](bot/rev10/README.md) | 🟢 **2.004,96 $** | +0,25 % | **0** | – | – | 5 | – | 16 |
 
 Capitale di partenza 2.000 $ simulati per bot; l'equity comprende le posizioni aperte ai prezzi di adesso.
 <!-- /RIEPILOGO -->
