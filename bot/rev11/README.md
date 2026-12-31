@@ -1,13 +1,13 @@
 # 🎯 Cecchino 29 Stop
 **BTC guida · versione D · Rev 11 · SIMULATO** (nessun ordine reale)
 
-## ⬆️ 2.008,95 $   (+0,45 %)
+## ⬆️ 2.004,02 $   (+0,20 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 34 giorni · ultimo controllo 2026-12-31 05:20 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 34 giorni · ultimo controllo 2026-12-31 05:31 UTC
 
 | Posizioni aperte | Ordini in attesa | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC | Ordini scaduti |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **5** | **0** | **0** | **0 %** | **+0,00 R** | **2** | **0** |
+| **4** | **0** | **1** | **0 %** | **-1,13 R** | **2** | **0** |
 
 **BTC adesso:** ultima candela 4h chiusa alle 2026-12-31 04:00: **+1,3 ATR (serve oltre 2,0)**
 
@@ -15,13 +15,18 @@ Capitale di partenza 2.000 $ simulati · attivo da 34 giorni · ultimo controllo
 
 | | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Variazione | Risultato | Stop | Fase | Da |
 |---|---|--:|--:|--:|--:|--:|:-:|--:|
-| 🔴 **SAND** | 2026-12-31 00:01 | 0,0295 | 0,0290 | -1,6 % | -13,96 $ | 0,0290 | 1 | 5 h |
-| 🟢 **XTZ** | 2026-12-31 00:01 | 0,1927 | 0,1949 | +1,2 % | +8,59 $ | 0,1887 | 1 | 5 h |
-| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0452 | -0,9 % | -6,24 $ | 0,0446 | 1 | 5 h |
-| 🟢 **COMP** | 2026-12-31 00:01 | 10,3101 | 10,3740 | +0,6 % | +6,18 $ | 10,3101 | 1 | 5 h |
-| 🟢 **LINK** | 2026-12-31 00:10 | 7,6483 | 7,8030 | +2,0 % | +14,39 $ | 7,7001 | 1 | 5 h |
+| 🟢 **XTZ** | 2026-12-31 00:01 | 0,1927 | 0,1949 | +1,2 % | +8,59 $ | 0,1887 | 1 | 6 h |
+| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0452 | -0,9 % | -6,40 $ | 0,0446 | 1 | 6 h |
+| 🟢 **COMP** | 2026-12-31 00:01 | 10,3101 | 10,3640 | +0,5 % | +5,21 $ | 10,3101 | 1 | 6 h |
+| 🟢 **LINK** | 2026-12-31 00:10 | 7,6483 | 7,7950 | +1,9 % | +13,65 $ | 7,7001 | 1 | 6 h |
 
 **Ultimo scatto di BTC:** 2026-12-31 00:00 UTC, +2,1 ATR (+3,28 %) → SAND (4,1 ATR), XTZ (2,5 ATR), AXS (2,3 ATR), MANA (2,0 ATR), AAVE (1,8 ATR), COMP (1,8 ATR), INJ (1,7 ATR), LINK (1,7 ATR)
+
+### Ultime operazioni chiuse
+
+| | Moneta | Entrata | Uscita | Risultato | R | Motivo |
+|---|---|---|---|--:|--:|---|
+| ❌ | SAND | 2026-12-31 00:00 | 2026-12-31 05:30 | -17,02 $ | -1,13 | stop iniziale |
 
 ---
 
