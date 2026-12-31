@@ -1,27 +1,27 @@
 # 🎯 Cecchino + Short
 **BTC guida long + short · Rev 10 · SIMULATO** (nessun ordine reale)
 
-## ⬆️ 2.021,39 $   (+1,07 %)
+## ⬆️ 2.022,81 $   (+1,14 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 34 giorni · ultimo controllo 2026-12-31 03:50 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 34 giorni · ultimo controllo 2026-12-31 04:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
 | **5** | **0** | **0 %** | **+0,00 R** | **long 2 / short 14** |
 
 **BTC adesso:**
-- long: candela 4 h chiusa alle 2026-12-31 00:00 UTC: **+2,1 ATR (serve oltre 2,0)**
+- long: candela 4 h chiusa alle 2026-12-31 04:00 UTC: **+1,3 ATR (serve oltre 2,0)**
 - short: candela 8 h chiusa alle 2026-12-31 00:00 UTC: **+2,27 % (serve sotto -1,50 %), BTC sotto la media 160**
 
 ### Posizioni aperte
 
 | | Lato | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Risultato | Stop | Fase | Da |
 |---|---|---|--:|--:|--:|--:|:-:|--:|
-| 🔴 **SAND** | long | 2026-12-31 00:01 | 0,0294 | 0,0292 | -7,75 $ | 0,0289 | 1 | 4 h |
-| 🔴 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1924 | -0,77 $ | 0,1887 | 1 | 4 h |
-| 🟢 **AXS** | long | 2026-12-31 00:01 | 0,5371 | 0,5502 | +24,46 $ | 0,5417 | 1 | 4 h |
-| 🔴 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0454 | -2,94 $ | 0,0446 | 1 | 4 h |
-| 🟢 **AAVE** | long | 2026-12-31 00:01 | 96,9400 | 98,4300 | +8,38 $ | 96,9400 | 1 | 4 h |
+| 🔴 **SAND** | long | 2026-12-31 00:01 | 0,0294 | 0,0292 | -6,85 $ | 0,0289 | 1 | 4 h |
+| 🔴 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1925 | -0,38 $ | 0,1887 | 1 | 4 h |
+| 🟢 **AXS** | long | 2026-12-31 00:01 | 0,5371 | 0,5506 | +25,20 $ | 0,5417 | 1 | 4 h |
+| 🔴 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0455 | -1,86 $ | 0,0446 | 1 | 4 h |
+| 🟢 **AAVE** | long | 2026-12-31 00:01 | 96,9400 | 98,1300 | +6,69 $ | 96,9400 | 1 | 4 h |
 
 **Ultimo segnale long:** 2026-12-31 00:00 UTC, BTC +3,28 % (+2,1 ATR) → SAND (+4,1 ATR), XTZ (+2,5 ATR), AXS (+2,3 ATR), MANA (+2,0 ATR), AAVE (+1,8 ATR), COMP (+1,8 ATR), INJ (+1,7 ATR), LINK (+1,7 ATR)
 
