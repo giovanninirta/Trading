@@ -1,13 +1,13 @@
 # 🎯 Cecchino + Short
 **BTC guida long + short · Rev 10 · SIMULATO** (nessun ordine reale)
 
-## ⬆️ 2.008,71 $   (+0,44 %)
+## ➡️ 2.000,29 $   (+0,01 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 10:31 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo 2026-12-31 10:50 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
-| **3** | **2** | **0 %** | **-0,60 R** | **long 2 / short 14** |
+| **2** | **3** | **33 %** | **-0,07 R** | **long 2 / short 14** |
 
 **BTC adesso:**
 - long: candela 4 h chiusa alle 2026-12-31 08:00 UTC: **+0,2 ATR (serve oltre 2,0)**
@@ -17,9 +17,8 @@ Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo
 
 | | Lato | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Risultato | Stop | Fase | Da |
 |---|---|---|--:|--:|--:|--:|:-:|--:|
-| 🟢 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1970 | +16,85 $ | 0,1948 | 1 | 11 h |
-| 🟢 **AXS** | long | 2026-12-31 00:01 | 0,5371 | 0,5460 | +16,62 $ | 0,5462 | 1 | 11 h |
-| 🔴 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0452 | -6,80 $ | 0,0446 | 1 | 11 h |
+| 🟢 **XTZ** | long | 2026-12-31 00:01 | 0,1926 | 0,1957 | +11,87 $ | 0,1948 | 1 | 11 h |
+| 🔴 **MANA** | long | 2026-12-31 00:01 | 0,0456 | 0,0451 | -8,51 $ | 0,0446 | 1 | 11 h |
 
 **Ultimo segnale long:** 2026-12-31 00:00 UTC, BTC +3,28 % (+2,1 ATR) → SAND (+4,1 ATR), XTZ (+2,5 ATR), AXS (+2,3 ATR), MANA (+2,0 ATR), AAVE (+1,8 ATR), COMP (+1,8 ATR), INJ (+1,7 ATR), LINK (+1,7 ATR)
 
@@ -29,6 +28,7 @@ Capitale di partenza 2.000 $ simulati · attivo da 35 giorni · ultimo controllo
 
 | | Moneta | Lato | Entrata | Uscita | Risultato | R | Motivo |
 |---|---|---|---|---|--:|--:|---|
+| ✅ | AXS | long | 2026-12-31 00:00 | 2026-12-31 10:45 | +14,88 $ | +0,99 | trailing |
 | ❌ | AAVE | long | 2026-12-31 00:00 | 2026-12-31 08:15 | -0,93 $ | -0,06 | pareggio |
 | ❌ | SAND | long | 2026-12-31 00:00 | 2026-12-31 06:00 | -17,03 $ | -1,14 | stop iniziale |
 
