@@ -9,12 +9,12 @@
    "atr": 0.003917592652473265,
    "stop": 0.18874018734752673,
    "stop0": 0.18874018734752673,
-   "massimo": 0.1958,
+   "massimo": 0.1962,
    "fase2": false,
    "quantita": 3828.882002453765,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798701300,
-   "ultima_chiusura": 0.1957,
+   "ultimo_15m": 1798702200,
+   "ultima_chiusura": 0.1962,
    "z": 2.4584895095812733,
    "eseguito": 1798675281
   },
@@ -30,8 +30,8 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798701300,
-   "ultima_chiusura": 0.04578,
+   "ultimo_15m": 1798702200,
+   "ultima_chiusura": 0.0454,
    "z": 2.011890321433649,
    "eseguito": 1798675281
   },
@@ -47,8 +47,8 @@
    "fase2": false,
    "quantita": 96.65513011095689,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798701300,
-   "ultima_chiusura": 10.363,
+   "ultimo_15m": 1798702200,
+   "ultima_chiusura": 10.384,
    "z": 1.8133083953761286,
    "eseguito": 1798675281
   },
@@ -64,8 +64,8 @@
    "fase2": false,
    "quantita": 93.03168888023438,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798701300,
-   "ultima_chiusura": 7.739,
+   "ultimo_15m": 1798702200,
+   "ultima_chiusura": 7.775,
    "z": 1.7104428044224607,
    "eseguito": 1798675846
   }
