@@ -7,14 +7,14 @@
    "entrata_t": 1798675274,
    "prezzo": 0.1926,
    "atr": 0.003917592652473265,
-   "stop": 0.1947236110212901,
+   "stop": 0.1948236110212901,
    "stop0": 0.18868240734752673,
-   "massimo": 0.2006,
+   "massimo": 0.2007,
    "fase2": false,
    "quantita": 3828.882002453765,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798710300,
-   "ultima_chiusura": 0.2006,
+   "ultimo_15m": 1798711200,
+   "ultima_chiusura": 0.2007,
    "z": 2.4584895095812733
   },
   {
@@ -29,7 +29,7 @@
    "fase2": false,
    "quantita": 1866.3299057647025,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798710300,
+   "ultimo_15m": 1798711200,
    "ultima_chiusura": 0.5505,
    "z": 2.3136443364423576
   },
@@ -45,7 +45,7 @@
    "fase2": false,
    "quantita": 15463.821408500744,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798710300,
+   "ultimo_15m": 1798711200,
    "ultima_chiusura": 0.0454,
    "z": 2.011890321433649
   }
