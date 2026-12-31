@@ -19,3 +19,4 @@ data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-12-31 06:00,SAND,VENDE (long),0.0289015,0.0289265,-1.14,-17.03,1982.97,stop iniziale
 2026-12-31 08:15,AAVE,VENDE (long),96.92,96.94,-0.06,-0.93,1982.04,pareggio
 2026-12-31 10:45,AXS,VENDE (long),0.545899,0.546248,+0.99,+14.88,1996.92,trailing
+2026-12-31 11:00,XTZ,VENDE (long),0.194625,0.194825,+0.44,+6.61,2003.53,trailing

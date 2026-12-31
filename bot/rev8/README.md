@@ -1,13 +1,13 @@
 # 🎯 Cecchino 29
 **BTC guida · versione C · Rev 8 · SIMULATO** (nessun ordine reale)
 
-## ➡️ 2.000,15 $   (+0,01 %)
+## ⬇️ 1.993,03 $   (-0,35 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 10:50 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2026-12-31 11:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Scatti di BTC |
 |:-:|:-:|:-:|:-:|:-:|
-| **2** | **3** | **33 %** | **-0,07 R** | **2** |
+| **1** | **4** | **50 %** | **+0,06 R** | **2** |
 
 **BTC adesso:** ultima candela 4h chiusa alle 2026-12-31 08:00: **+0,2 ATR (serve oltre 2,0)**
 
@@ -15,8 +15,7 @@ Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo
 
 | | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Variazione | Risultato | Stop | Fase | Da |
 |---|---|--:|--:|--:|--:|--:|:-:|--:|
-| 🟢 **XTZ** | 2026-12-31 00:01 | 0,1926 | 0,1957 | +1,6 % | +11,87 $ | 0,1948 | 1 | 11 h |
-| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0451 | -1,2 % | -8,66 $ | 0,0447 | 1 | 11 h |
+| 🔴 **MANA** | 2026-12-31 00:01 | 0,0456 | 0,0449 | -1,5 % | -10,52 $ | 0,0447 | 1 | 11 h |
 
 **Ultimo scatto di BTC:** 2026-12-31 00:00 UTC, +2,1 ATR (+3,28 %) → SAND (4,1 ATR), XTZ (2,5 ATR), AXS (2,3 ATR), MANA (2,0 ATR), AAVE (1,8 ATR), COMP (1,8 ATR), INJ (1,7 ATR), LINK (1,7 ATR)
 
@@ -24,6 +23,7 @@ Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo
 
 | | Moneta | Entrata | Uscita | Risultato | R | Motivo |
 |---|---|---|---|--:|--:|---|
+| ✅ | XTZ | 2026-12-31 00:00 | 2026-12-31 11:00 | +6,61 $ | +0,44 | trailing |
 | ✅ | AXS | 2026-12-31 00:00 | 2026-12-31 10:45 | +14,86 $ | +0,99 | trailing |
 | ❌ | AAVE | 2026-12-31 00:00 | 2026-12-31 08:15 | -0,90 $ | -0,06 | pareggio |
 | ❌ | SAND | 2026-12-31 00:00 | 2026-12-31 06:00 | -17,02 $ | -1,13 | stop iniziale |

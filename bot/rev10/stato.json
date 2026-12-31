@@ -1,23 +1,6 @@
 {
- "capitale": 1996.920426911192,
+ "capitale": 2003.5349613117676,
  "posizioni": [
-  {
-   "moneta": "XTZ",
-   "lato": "long",
-   "ingresso": 1798675200,
-   "entrata_t": 1798675278,
-   "prezzo": 0.1926,
-   "atr": 0.003916771527672922,
-   "stop": 0.1948248427084906,
-   "stop0": 0.18868322847232707,
-   "estremo": 0.2007,
-   "fase2": false,
-   "quantita": 3829.6847018064327,
-   "rischio_usd": 15.0,
-   "ultimo_15m": 1798713000,
-   "ultima_chiusura": 0.1969,
-   "z": 2.4591184691634935
-  },
   {
    "moneta": "MANA",
    "lato": "long",
@@ -31,8 +14,8 @@
    "fase2": false,
    "quantita": 15465.244107829954,
    "rischio_usd": 15.0,
-   "ultimo_15m": 1798713000,
-   "ultima_chiusura": 0.04524,
+   "ultimo_15m": 1798713900,
+   "ultima_chiusura": 0.04489,
    "z": 2.0121040678375426
   }
  ],
@@ -40,9 +23,9 @@
   "long": 1798689600,
   "short": 1798675200
  },
- "chiuse": 3,
- "vinte": 1,
- "somma_r": -0.20530487258720687,
+ "chiuse": 4,
+ "vinte": 2,
+ "somma_r": 0.23566408745116896,
  "segnali": {
   "long": 2,
   "short": 14
@@ -94,6 +77,17 @@
  },
  "avvio": 1795712313,
  "ultime": [
+  {
+   "moneta": "XTZ",
+   "lato": "long",
+   "entrata": 1798675200,
+   "uscita": 1798714800,
+   "prezzo_in": 0.1926,
+   "prezzo_out": 0.19462471446739302,
+   "r": 0.4409689600383758,
+   "usd": 6.6145344005756375,
+   "nota": "trailing"
+  },
   {
    "moneta": "AXS",
    "lato": "long",

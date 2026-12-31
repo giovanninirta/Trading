@@ -18,3 +18,4 @@ data_utc,moneta,azione,prezzo,stop,R,risultato_usd,capitale_usd,nota
 2026-12-31 00:30,INJ,ORDINE ANNULLATO,5.15761,,,,2000.00,posizioni gia' piene
 2026-12-31 05:30,SAND,VENDE,0.0289502,0.0289752,-1.13,-17.02,1982.98,stop iniziale
 2026-12-31 09:30,LINK,VENDE,7.69864,7.70015,+0.24,+3.60,1986.58,trailing
+2026-12-31 11:00,XTZ,VENDE,0.194623,0.194824,+0.43,+6.39,1992.96,trailing
