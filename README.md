@@ -7,15 +7,15 @@ Tutti i bot sono **simulati**: seguono i prezzi veri di Kraken e registrano cosa
 <!-- RIEPILOGO -->
 ## 📡 Situazione adesso
 
-BTC **46.778 $** · aggiornato alle **07:41 UTC** del 02/01/2027 (ogni 10 minuti) · ATR 4 h di BTC 891 $
+BTC **46.738 $** · aggiornato alle **07:51 UTC** del 02/01/2027 (ogni 10 minuti) · ATR 4 h di BTC 891 $
 
 ### Quanto manca al prossimo segnale
 Il segnale conta solo **alla chiusura della candela**: guarda il movimento della candela in corso rispetto alla chiusura precedente.
 
 | Segnale (bot) | Candela in corso | Movimento adesso | Serve alla chiusura | Manca | Chiude |
 |---|---|--:|---|--:|---|
-| **Long, BTC oltre 2 ATR** (Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 04:00 | **−0,5 ATR** (−0,96 %) | oltre +2,0 ATR → BTC sopra **49.013 $** | **+2,5 ATR** = +2.235 $ (+4,78 %) | 08:00 UTC (tra 18 min) |
-| **Short, BTC sotto −1,5 %** (Cecchino + Short) | 8 h dalle 00:00 | **−1,15 %** | sotto −1,5 % → BTC sotto **46.612 $** e BTC sotto 57.201 $ (media 160 × 1,05): ✅ sì | **−0,36 %** = −166 $ | 08:00 UTC (tra 18 min) |
+| **Long, BTC oltre 2 ATR** (Cecchino 29, Cecchino 29 Stop, Cecchino + Short) | 4 h dalle 04:00 | **−0,6 ATR** (−1,05 %) | oltre +2,0 ATR → BTC sopra **49.013 $** | **+2,6 ATR** = +2.276 $ (+4,87 %) | 08:00 UTC (tra 9 min) |
+| **Short, BTC sotto −1,5 %** (Cecchino + Short) | 8 h dalle 00:00 | **−1,24 %** | sotto −1,5 % → BTC sotto **46.612 $** e BTC sotto 57.201 $ (media 160 × 1,05): ✅ sì | **−0,27 %** = −125 $ | 08:00 UTC (tra 9 min) |
 
 ### Bot
 
@@ -23,7 +23,7 @@ Il segnale conta solo **alla chiusura della candela**: guarda il movimento della
 |---|--:|--:|:-:|:-:|:-:|:-:|:-:|:-:|
 | [🎯 Cecchino 29](bot/rev8/README.md) | 🔴 **1.986,89 $** | −0,66 % | **5** | 40 % | -0,17 R | 0 | – | 2 |
 | [🎯 Cecchino 29 Stop](bot/rev11/README.md) | 🔴 **1.973,64 $** | −1,32 % | **5** | 40 % | -0,35 R | 0 | 0 | 2 |
-| [🎯 Cecchino + Short](bot/rev10/README.md) | 🔴 **1.993,38 $** | −0,33 % | **5** | 40 % | -0,18 R | 1 | – | 18 |
+| [🎯 Cecchino + Short](bot/rev10/README.md) | 🔴 **1.993,93 $** | −0,30 % | **5** | 40 % | -0,18 R | 1 | – | 18 |
 
 Capitale di partenza 2.000 $ simulati per bot; l'equity comprende le posizioni aperte ai prezzi di adesso.
 <!-- /RIEPILOGO -->
