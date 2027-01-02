@@ -1,9 +1,9 @@
 # 🎯 Cecchino + Short
 **BTC guida long + short · Rev 10 · SIMULATO** (nessun ordine reale)
 
-## ⬇️ 1.995,04 $   (-0,25 %)
+## ⬇️ 1.996,70 $   (-0,16 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 37 giorni · ultimo controllo 2027-01-02 06:50 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 37 giorni · ultimo controllo 2027-01-02 07:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
@@ -17,7 +17,7 @@ Capitale di partenza 2.000 $ simulati · attivo da 37 giorni · ultimo controllo
 
 | | Lato | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Risultato | Stop | Fase | Da |
 |---|---|---|--:|--:|--:|--:|:-:|--:|
-| 🟢 **ATOM** | short | 2027-01-02 00:01 | 0,8960 | 0,8810 | +8,31 $ | 0,9229 | 1 | 7 h |
+| 🟢 **ATOM** | short | 2027-01-02 00:01 | 0,8960 | 0,8780 | +9,98 $ | 0,9229 | 1 | 7 h |
 
 **Ultimo segnale long:** 2026-12-31 00:00 UTC, BTC +3,28 % (+2,1 ATR) → SAND (+4,1 ATR), XTZ (+2,5 ATR), AXS (+2,3 ATR), MANA (+2,0 ATR), AAVE (+1,8 ATR), COMP (+1,8 ATR), INJ (+1,7 ATR), LINK (+1,7 ATR)
 
