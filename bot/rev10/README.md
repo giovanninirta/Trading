@@ -1,23 +1,23 @@
 # 🎯 Cecchino + Short
 **BTC guida long + short · Rev 10 · SIMULATO** (nessun ordine reale)
 
-## ⬇️ 1.992,82 $   (-0,36 %)
+## ⬇️ 1.993,93 $   (-0,30 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2027-01-02 03:50 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2027-01-02 04:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
 | **1** | **5** | **40 %** | **-0,18 R** | **long 2 / short 16** |
 
 **BTC adesso:**
-- long: candela 4 h chiusa alle 2027-01-02 00:00 UTC: **-2,2 ATR (serve oltre 2,0)**
+- long: candela 4 h chiusa alle 2027-01-02 04:00 UTC: **-0,1 ATR (serve oltre 2,0)**
 - short: candela 8 h chiusa alle 2027-01-02 00:00 UTC: **-3,49 % (serve sotto -1,50 %), BTC sotto la media 160**
 
 ### Posizioni aperte
 
 | | Lato | Dal (UTC) | Prezzo d'ingresso | Prezzo ora | Risultato | Stop | Fase | Da |
 |---|---|---|--:|--:|--:|--:|:-:|--:|
-| 🟢 **ATOM** | short | 2027-01-02 00:01 | 0,8960 | 0,8850 | +6,10 $ | 0,9229 | 1 | 4 h |
+| 🟢 **ATOM** | short | 2027-01-02 00:01 | 0,8960 | 0,8830 | +7,20 $ | 0,9229 | 1 | 4 h |
 
 **Ultimo segnale long:** 2026-12-31 00:00 UTC, BTC +3,28 % (+2,1 ATR) → SAND (+4,1 ATR), XTZ (+2,5 ATR), AXS (+2,3 ATR), MANA (+2,0 ATR), AAVE (+1,8 ATR), COMP (+1,8 ATR), INJ (+1,7 ATR), LINK (+1,7 ATR)
 
