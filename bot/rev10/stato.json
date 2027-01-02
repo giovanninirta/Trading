@@ -1,31 +1,13 @@
 {
- "capitale": 1986.7251263269661,
- "posizioni": [
-  {
-   "moneta": "ATOM",
-   "lato": "short",
-   "ingresso": 1798848000,
-   "entrata_t": 1798848072,
-   "prezzo": 0.896,
-   "atr": 0.029875027998273896,
-   "stop": 0.9228875251984465,
-   "stop0": 0.9228875251984465,
-   "estremo": 0.872,
-   "fase2": false,
-   "quantita": 554.1766427916971,
-   "rischio_usd": 14.900438447452245,
-   "ultimo_15m": 1798875900,
-   "ultima_chiusura": 0.883,
-   "z": -2.073375049824173
-  }
- ],
+ "capitale": 1992.912212899131,
+ "posizioni": [],
  "ultima_candela": {
   "long": 1798862400,
   "short": 1798848000
  },
- "chiuse": 5,
- "vinte": 2,
- "somma_r": -0.8849915782022565,
+ "chiuse": 6,
+ "vinte": 3,
+ "somma_r": -0.46976308717602705,
  "segnali": {
   "long": 2,
   "short": 16
@@ -81,6 +63,17 @@
  },
  "avvio": 1795712313,
  "ultime": [
+  {
+   "moneta": "ATOM",
+   "lato": "short",
+   "entrata": 1798848000,
+   "uscita": 1798876800,
+   "prezzo_in": 0.896,
+   "prezzo_out": 0.8835002832861191,
+   "r": 0.41522849102622944,
+   "usd": 6.187086572164809,
+   "nota": "8 ore senza fase 2"
+  },
   {
    "moneta": "MANA",
    "lato": "long",
