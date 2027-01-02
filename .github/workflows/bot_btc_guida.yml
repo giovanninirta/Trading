@@ -6,10 +6,11 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["bot/rev8/*.py", "bot/rev10/*.py", "bot/rev11/*.py", "bot/riepilogo.py", ".github/workflows/bot_btc_guida.yml"]
+    paths: ["bot/rev8/*.py", "bot/rev10/*.py", "bot/rev11/*.py", "bot/riepilogo.py", "guardiano/*.py", "guardiano/soglie.txt", ".github/workflows/bot_btc_guida.yml"]
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: scrittura-repository
@@ -38,12 +39,19 @@ jobs:
       - name: Riepilogo dal vivo nel README principale
         if: always()
         run: python bot/riepilogo.py
+      - name: Guardiano (soglie sulla chiusura giornaliera, solo avvisi)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python guardiano/guardiano.py
       - name: Salva i risultati
         if: always()
         run: |
           git config user.name "bot-btc-guida"
           git config user.email "bot-btc-guida@users.noreply.github.com"
           git add bot/rev8 bot/rev10 bot/rev11 README.md
+          if [ -f guardiano/stato.json ]; then git add guardiano/stato.json guardiano/README.md; fi
           git diff --cached --quiet && exit 0
           git commit -m "Bot BTC guida: aggiornamento $(date -u +%Y-%m-%d_%H:%M)"
           git pull --rebase

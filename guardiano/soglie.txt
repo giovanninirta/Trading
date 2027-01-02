@@ -1,0 +1,10 @@
+# SOGLIE DEL GUARDIANO - puoi modificare questo file anche dall'iPhone (GitHub → matita → Commit).
+# Una riga per soglia:   COPPIA ; sopra|sotto ; prezzo ; cosa fare
+# Scadenza:              SCADENZA ; AAAA-MM-GG ; cosa fare
+# Conta solo la CHIUSURA giornaliera (00:00 UTC) su Kraken. Coppie: XBTUSDC = BTC/USDC, SOLXBT = SOL/BTC.
+# Le righe che iniziano con # sono ignorate. Prezzi con il punto, senza separatore delle migliaia.
+
+XBTUSDC ; sopra ; 51300   ; Annullare gli acquisti a 44.500 e 42.500, rientrare con 6.463 USDC
+ZECUSD  ; sotto ; 930     ; Vendere ZEC e girare in BTC
+SOLXBT  ; sotto ; 0.00120 ; Annullare la vendita a 0,00130 e girare SOL in BTC
+SCADENZA ; 2027-01-31     ; Scadenza del piano: rientrare in BTC con ciò che resta

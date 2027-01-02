@@ -1,0 +1,22 @@
+name: Guardiano - avviso di prova
+
+# Solo a mano: manda un avviso di prova per verificare che arrivi sull'iPhone.
+# Il controllo vero delle soglie gira dentro "Bot BTC guida" (ogni 10 minuti, agisce una volta al giorno).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Avviso di prova
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 guardiano/guardiano.py --prova

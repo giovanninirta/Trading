@@ -28,6 +28,9 @@ Il segnale conta solo **alla chiusura della candela**: guarda il movimento della
 Capitale di partenza 2.000 $ simulati per bot; l'equity comprende le posizioni aperte ai prezzi di adesso.
 <!-- /RIEPILOGO -->
 
+## 🛡️ Guardiano
+**[Soglie e stato](guardiano/)** · avvisa (non fa ordini) quando la chiusura giornaliera Kraken supera una soglia di [`guardiano/soglie.txt`](guardiano/soglie.txt). Gira insieme ai bot; [avviso di prova](https://github.com/giovanninirta/Trading/actions/workflows/guardiano.yml).
+
 ## 🚀 Bot attivi: "BTC guida" (dopo uno scatto forte di BTC)
 Perpetui Kraken, simulati. Avviati ogni 10 minuti da cron-job.org ([esecuzioni](https://github.com/giovanninirta/Trading/actions/workflows/bot_btc_guida.yml)).
 
