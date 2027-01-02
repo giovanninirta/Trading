@@ -3,7 +3,7 @@
 
 ## ⬇️ 1.996,70 $   (-0,16 %)
 
-Capitale di partenza 2.000 $ simulati · attivo da 36 giorni · ultimo controllo 2027-01-02 04:50 UTC
+Capitale di partenza 2.000 $ simulati · attivo da 37 giorni · ultimo controllo 2027-01-02 05:01 UTC
 
 | Posizioni aperte | Operazioni chiuse | Vinte | Risultato medio | Segnali di BTC |
 |:-:|:-:|:-:|:-:|:-:|
